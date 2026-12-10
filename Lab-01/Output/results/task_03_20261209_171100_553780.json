@@ -1,0 +1,37 @@
+{
+  "task": 3,
+  "status": "passed",
+  "steps": [
+    {
+      "action": "Visit https://example.com",
+      "title": "Lab Practice - Home",
+      "url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html"
+    },
+    {
+      "action": "Visit https://www.python.org",
+      "title": "Lab Practice - Python",
+      "url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html"
+    },
+    {
+      "action": "Visit https://www.selenium.dev",
+      "title": "Lab Practice - Selenium",
+      "url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/selenium.html"
+    },
+    {
+      "action": "Back once",
+      "title": "Lab Practice - Python",
+      "url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html"
+    },
+    {
+      "action": "Back twice",
+      "title": "Lab Practice - Home",
+      "url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html"
+    },
+    {
+      "action": "Forward once",
+      "title": "Lab Practice - Python",
+      "url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html"
+    }
+  ],
+  "screenshot": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/task_03_20261209_171100_553780.png"
+}

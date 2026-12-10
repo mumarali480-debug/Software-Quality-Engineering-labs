@@ -1,0 +1,7 @@
+Lab-01 / Tasks / Task-02
+Script: task_02_page_information.py
+Mode: Actual Selenium execution on local navigation practice pages
+Exit code: 0
+
+Current URL: file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html
+Page Title: Lab Practice - Python

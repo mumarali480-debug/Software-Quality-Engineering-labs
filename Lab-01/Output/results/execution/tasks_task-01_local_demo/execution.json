@@ -1,0 +1,41 @@
+{
+  "lab": "Lab-01",
+  "task": "Task-01",
+  "category": "Tasks",
+  "title": "task 01 basic navigation",
+  "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Tasks/Task-01/task_01_basic_navigation.py",
+  "started_at_utc": "2026-12-09T12:10:49.328066+00:00",
+  "execution_mode": "Actual Selenium execution on local navigation practice pages",
+  "headless": true,
+  "platform": "Linux",
+  "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/results/execution/tasks_task-01_local_demo/stdout.txt",
+  "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/results/execution/tasks_task-01_local_demo/stderr.txt",
+  "screenshots": [
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/execution/tasks_task-01_local_demo/browser_01_final.png"
+  ],
+  "browser_sessions": [
+    {
+      "number": 1,
+      "browser_version": "159.0.8154.59",
+      "final_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html",
+      "final_title": "Lab Practice - Home"
+    }
+  ],
+  "notes": [
+    "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results."
+  ],
+  "navigation": [
+    {
+      "requested_url": "https://www.google.com",
+      "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/search.html"
+    },
+    {
+      "requested_url": "https://www.wikipedia.org",
+      "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html"
+    }
+  ],
+  "exit_code": 0,
+  "status": "Completed",
+  "duration_seconds": 10.447,
+  "finished_at_utc": "2026-12-09T12:10:59.843114+00:00"
+}

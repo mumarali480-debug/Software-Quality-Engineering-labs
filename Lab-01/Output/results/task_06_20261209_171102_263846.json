@@ -1,0 +1,32 @@
+{
+  "task": 6,
+  "status": "passed",
+  "steps": [
+    {
+      "action": "First website",
+      "title": "Lab Practice - Home",
+      "url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html"
+    },
+    {
+      "action": "Second website",
+      "title": "Lab Practice - Python",
+      "url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html"
+    },
+    {
+      "action": "Back",
+      "title": "Lab Practice - Home",
+      "url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html"
+    },
+    {
+      "action": "Forward",
+      "title": "Lab Practice - Python",
+      "url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html"
+    },
+    {
+      "action": "Refresh",
+      "title": "Lab Practice - Python",
+      "url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html"
+    }
+  ],
+  "screenshot": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/task_06_20261209_171102_263846.png"
+}

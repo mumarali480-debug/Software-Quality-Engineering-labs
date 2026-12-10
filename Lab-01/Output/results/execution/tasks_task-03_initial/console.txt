@@ -1,0 +1,12 @@
+Lab-01 / Tasks / Task-03
+Script: task_03_three_websites.py
+Mode: Actual Selenium execution
+Exit code: 0
+
+Visit https://example.com:  | https://example.com/
+Visit https://www.python.org:  | https://www.python.org/
+Visit https://www.selenium.dev:  | https://www.selenium.dev/
+Back once:  | https://www.python.org/
+Back twice:  | https://example.com/
+Forward once:  | https://www.python.org/
+Results: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/results/task_03_20261209_170444_901664.json

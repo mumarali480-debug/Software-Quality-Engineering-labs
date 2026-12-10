@@ -1,0 +1,4 @@
+Before refresh: Lab Practice - Home | file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html
+After refresh: Lab Practice - Home | file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html
+Title remained the same: True
+Results: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/results/task_05_20261209_171101_708086.json

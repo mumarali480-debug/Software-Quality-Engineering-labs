@@ -1,0 +1,37 @@
+{
+  "task": 3,
+  "status": "passed",
+  "steps": [
+    {
+      "action": "Visit https://example.com",
+      "title": "",
+      "url": "https://example.com/"
+    },
+    {
+      "action": "Visit https://www.python.org",
+      "title": "",
+      "url": "https://www.python.org/"
+    },
+    {
+      "action": "Visit https://www.selenium.dev",
+      "title": "",
+      "url": "https://www.selenium.dev/"
+    },
+    {
+      "action": "Back once",
+      "title": "",
+      "url": "https://www.python.org/"
+    },
+    {
+      "action": "Back twice",
+      "title": "",
+      "url": "https://example.com/"
+    },
+    {
+      "action": "Forward once",
+      "title": "",
+      "url": "https://www.python.org/"
+    }
+  ],
+  "screenshot": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/task_03_20261209_170444_901664.png"
+}

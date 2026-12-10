@@ -1,0 +1,18 @@
+{
+  "task": 5,
+  "status": "passed",
+  "steps": [
+    {
+      "action": "Before refresh",
+      "title": "Lab Practice - Home",
+      "url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html"
+    },
+    {
+      "action": "After refresh",
+      "title": "Lab Practice - Home",
+      "url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html"
+    }
+  ],
+  "title_unchanged": true,
+  "screenshot": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/task_05_20261209_171101_708086.png"
+}

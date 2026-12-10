@@ -1,0 +1,11 @@
+Lab-01 / Tasks / Task-04
+Script: task_04_browser_history.py
+Mode: Actual Selenium execution on local navigation practice pages
+Exit code: 0
+
+Open https://example.com: Lab Practice - Home | file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html
+Open https://www.python.org: Lab Practice - Python | file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html
+Open https://www.selenium.dev: Lab Practice - Selenium | file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/selenium.html
+Title after two Back operations: Lab Practice - Home | file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html
+Title after Forward: Lab Practice - Python | file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html
+Results: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/results/task_04_20261209_171101_143602.json
