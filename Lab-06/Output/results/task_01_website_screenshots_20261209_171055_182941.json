@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://www.wikipedia.org/",
+    "status": "saved",
+    "title": "Lab Practice - Home",
+    "screenshot": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_01_01_wikipedia_20261209_171055_182941.png"
+  },
+  {
+    "url": "https://www.python.org/",
+    "status": "saved",
+    "title": "Lab Practice - Python",
+    "screenshot": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_01_02_python_20261209_171055_182941.png"
+  },
+  {
+    "url": "https://www.selenium.dev/",
+    "status": "saved",
+    "title": "Lab Practice - Selenium",
+    "screenshot": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_01_03_selenium_20261209_171055_182941.png"
+  }
+]

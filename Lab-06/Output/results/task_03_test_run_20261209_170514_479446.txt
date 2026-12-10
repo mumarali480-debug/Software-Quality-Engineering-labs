@@ -1,0 +1,31 @@
+test_01_correct_title (__main__.ScreenshotDemo.test_01_correct_title) ... ok
+test_02_intentional_failure (__main__.ScreenshotDemo.test_02_intentional_failure) ... 
+Screenshot: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_03___main__.ScreenshotDemo.test_02_intentional_failure_failure_20261209_170514_851572.png
+FAIL
+test_03_intentional_error (__main__.ScreenshotDemo.test_03_intentional_error) ... 
+Screenshot: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_03___main__.ScreenshotDemo.test_03_intentional_error_error_20261209_170515_120449.png
+ERROR
+
+======================================================================
+ERROR: test_03_intentional_error (__main__.ScreenshotDemo.test_03_intentional_error)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Tasks/Task-03/task_03.py", line 110, in test_03_intentional_error
+    raise RuntimeError("Deliberate unexpected error to demonstrate addError capture.")
+RuntimeError: Deliberate unexpected error to demonstrate addError capture.
+
+======================================================================
+FAIL: test_02_intentional_failure (__main__.ScreenshotDemo.test_02_intentional_failure)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Tasks/Task-03/task_03.py", line 103, in test_02_intentional_failure
+    self.assertEqual(
+AssertionError: 'Screenshot Demo' != 'Intentionally incorrect expected title'
+- Screenshot Demo
++ Intentionally incorrect expected title
+ : Deliberate assertion failure to demonstrate screenshot capture.
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.795s
+
+FAILED (failures=1, errors=1)

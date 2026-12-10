@@ -1,0 +1,21 @@
+Lab-06 / Exercises / Exercise-03
+Script: exercise_03_screenshot_on_failure.py
+Mode: Actual Selenium execution on generated local demonstration pages
+Exit code: 1
+
+
+STDERR
+F
+======================================================================
+FAIL: test_page_title (__main__.ScreenshotTest.test_page_title)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Exercises/Exercise-03/exercise_03_screenshot_on_failure.py", line 22, in test_page_title
+    assert "Google" in self.driver.title
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+----------------------------------------------------------------------
+Ran 1 test in 0.241s
+
+FAILED (failures=1)

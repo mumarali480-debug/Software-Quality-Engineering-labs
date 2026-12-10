@@ -1,0 +1,8 @@
+Lab-06 / Exercises / Exercise-01
+Script: exercise_01_browser_screenshot.py
+Mode: Actual Selenium execution on generated local demonstration pages
+Exit code: 0
+
+Screenshot saved.
+Base64 characters: 155012
+PNG bytes: 116258

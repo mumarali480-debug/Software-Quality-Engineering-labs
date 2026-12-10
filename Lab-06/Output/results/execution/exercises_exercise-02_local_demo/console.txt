@@ -1,0 +1,6 @@
+Lab-06 / Exercises / Exercise-02
+Script: exercise_02_element_screenshot.py
+Mode: Actual Selenium execution on generated local demonstration pages
+Exit code: 0
+
+Element screenshot saved.

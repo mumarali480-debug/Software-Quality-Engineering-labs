@@ -1,0 +1,9 @@
+Lab-06 / Tasks / Task-01
+Script: task_01.py
+Mode: Actual Selenium execution on generated local demonstration pages
+Exit code: 0
+
+Saved wikipedia: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_01_01_wikipedia_20261209_171055_182941.png
+Saved python: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_01_02_python_20261209_171055_182941.png
+Saved selenium: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_01_03_selenium_20261209_171055_182941.png
+Results: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/task_01_website_screenshots_20261209_171055_182941.json

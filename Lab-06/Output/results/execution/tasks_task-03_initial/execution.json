@@ -1,0 +1,45 @@
+{
+  "lab": "Lab-06",
+  "task": "Task-03",
+  "category": "Tasks",
+  "title": "task 03",
+  "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Tasks/Task-03/task_03.py",
+  "started_at_utc": "2026-12-09T12:05:14.384651+00:00",
+  "execution_mode": "Actual Selenium execution",
+  "headless": true,
+  "platform": "Linux",
+  "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/tasks_task-03_initial/stdout.txt",
+  "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/tasks_task-03_initial/stderr.txt",
+  "screenshots": [
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/execution/tasks_task-03_initial/browser_01_final.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_03___main__.ScreenshotDemo.test_02_intentional_failure_failure_20261209_170514_851572.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/execution/tasks_task-03_initial/browser_02_final.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_03___main__.ScreenshotDemo.test_03_intentional_error_error_20261209_170515_120449.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/execution/tasks_task-03_initial/browser_03_final.png"
+  ],
+  "browser_sessions": [
+    {
+      "number": 1,
+      "browser_version": "159.0.8154.59",
+      "final_url": "data:text/html;charset=utf-8,%3C%21doctype%20html%3E%0A%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22utf-8%22%3E%3Ctitle%3EScreenshot%20Demo%3C/title%3E%0A%3Cstyle%3Ebody%20%7Bfont%3A%2022px%20sans-serif%3B%20margin%3A%2070px%3B%20color%3A%20%2317324d%3B%7D%0Asection%20%7Bborder%3A%202px%20solid%20%2326778b%3B%20padding%3A%2028px%3B%20max-width%3A%20850px%3B%7D%3C/style%3E%0A%3C/head%3E%3Cbody%3E%3Csection%3E%3Ch1%3ELab%2006%3A%20Screenshot%20evidence%3C/h1%3E%0A%3Cp%3EThis%20page%20is%20loaded%20locally%20for%20a%20controlled%20Selenium%20demonstration.%3C/p%3E%0A%3Cp%3EThe%20suite%20intentionally%20includes%20a%20failed%20assertion%20and%20an%20unexpected%20error.%0ATheir%20screenshots%20should%20be%20captured%20before%20Chrome%20closes.%3C/p%3E%0A%3C/section%3E%3C/body%3E%3C/html%3E",
+      "final_title": "Screenshot Demo"
+    },
+    {
+      "number": 2,
+      "browser_version": "159.0.8154.59",
+      "final_url": "data:text/html;charset=utf-8,%3C%21doctype%20html%3E%0A%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22utf-8%22%3E%3Ctitle%3EScreenshot%20Demo%3C/title%3E%0A%3Cstyle%3Ebody%20%7Bfont%3A%2022px%20sans-serif%3B%20margin%3A%2070px%3B%20color%3A%20%2317324d%3B%7D%0Asection%20%7Bborder%3A%202px%20solid%20%2326778b%3B%20padding%3A%2028px%3B%20max-width%3A%20850px%3B%7D%3C/style%3E%0A%3C/head%3E%3Cbody%3E%3Csection%3E%3Ch1%3ELab%2006%3A%20Screenshot%20evidence%3C/h1%3E%0A%3Cp%3EThis%20page%20is%20loaded%20locally%20for%20a%20controlled%20Selenium%20demonstration.%3C/p%3E%0A%3Cp%3EThe%20suite%20intentionally%20includes%20a%20failed%20assertion%20and%20an%20unexpected%20error.%0ATheir%20screenshots%20should%20be%20captured%20before%20Chrome%20closes.%3C/p%3E%0A%3C/section%3E%3C/body%3E%3C/html%3E",
+      "final_title": "Screenshot Demo"
+    },
+    {
+      "number": 3,
+      "browser_version": "159.0.8154.59",
+      "final_url": "data:text/html;charset=utf-8,%3C%21doctype%20html%3E%0A%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22utf-8%22%3E%3Ctitle%3EScreenshot%20Demo%3C/title%3E%0A%3Cstyle%3Ebody%20%7Bfont%3A%2022px%20sans-serif%3B%20margin%3A%2070px%3B%20color%3A%20%2317324d%3B%7D%0Asection%20%7Bborder%3A%202px%20solid%20%2326778b%3B%20padding%3A%2028px%3B%20max-width%3A%20850px%3B%7D%3C/style%3E%0A%3C/head%3E%3Cbody%3E%3Csection%3E%3Ch1%3ELab%2006%3A%20Screenshot%20evidence%3C/h1%3E%0A%3Cp%3EThis%20page%20is%20loaded%20locally%20for%20a%20controlled%20Selenium%20demonstration.%3C/p%3E%0A%3Cp%3EThe%20suite%20intentionally%20includes%20a%20failed%20assertion%20and%20an%20unexpected%20error.%0ATheir%20screenshots%20should%20be%20captured%20before%20Chrome%20closes.%3C/p%3E%0A%3C/section%3E%3C/body%3E%3C/html%3E",
+      "final_title": "Screenshot Demo"
+    }
+  ],
+  "notes": [],
+  "exit_code": 1,
+  "status": "Failed",
+  "duration_seconds": 0.801,
+  "finished_at_utc": "2026-12-09T12:05:15.274931+00:00"
+}

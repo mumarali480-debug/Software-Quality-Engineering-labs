@@ -1,0 +1,25 @@
+{
+  "mode": "intentional-failure-and-error-demo",
+  "tests_run": 3,
+  "successful": false,
+  "failures": [
+    "__main__.ScreenshotDemo.test_02_intentional_failure"
+  ],
+  "errors": [
+    "__main__.ScreenshotDemo.test_03_intentional_error"
+  ],
+  "screenshots": [
+    {
+      "test": "__main__.ScreenshotDemo.test_02_intentional_failure",
+      "event": "failure",
+      "status": "saved",
+      "screenshot": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_03___main__.ScreenshotDemo.test_02_intentional_failure_failure_20261209_170514_851572.png"
+    },
+    {
+      "test": "__main__.ScreenshotDemo.test_03_intentional_error",
+      "event": "error",
+      "status": "saved",
+      "screenshot": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_03___main__.ScreenshotDemo.test_03_intentional_error_error_20261209_170515_120449.png"
+    }
+  ]
+}

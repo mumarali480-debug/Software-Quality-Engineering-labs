@@ -1,0 +1,38 @@
+{
+  "lab": "Lab-06",
+  "task": "Exercise-01",
+  "category": "Exercises",
+  "title": "exercise 01 browser screenshot",
+  "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Exercises/Exercise-01/exercise_01_browser_screenshot.py",
+  "started_at_utc": "2026-12-09T12:10:50.902492+00:00",
+  "execution_mode": "Actual Selenium execution on generated local demonstration pages",
+  "headless": true,
+  "platform": "Linux",
+  "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/exercises_exercise-01_local_demo/stdout.txt",
+  "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/exercises_exercise-01_local_demo/stderr.txt",
+  "screenshots": [
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/wikipedia_screenshot.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/execution/exercises_exercise-01_local_demo/browser_01_final.png"
+  ],
+  "browser_sessions": [
+    {
+      "number": 1,
+      "browser_version": "159.0.8154.59",
+      "final_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html",
+      "final_title": "Lab Practice - Home"
+    }
+  ],
+  "notes": [
+    "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results."
+  ],
+  "navigation": [
+    {
+      "requested_url": "https://www.wikipedia.org",
+      "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html"
+    }
+  ],
+  "exit_code": 0,
+  "status": "Completed",
+  "duration_seconds": 2.88,
+  "finished_at_utc": "2026-12-09T12:10:53.907867+00:00"
+}

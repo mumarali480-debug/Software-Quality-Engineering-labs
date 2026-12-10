@@ -1,0 +1,2 @@
+Header screenshot saved: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_02_python_header_20261209_171056_245945.png
+Results: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/task_02_header_screenshot_20261209_171056_245945.json
