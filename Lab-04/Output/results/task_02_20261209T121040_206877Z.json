@@ -1,0 +1,15 @@
+{
+  "lab": "Lab-04",
+  "task": "task_02",
+  "status": "PASSED",
+  "url": "https://demoqa.com/alerts",
+  "started_at_utc": "2026-12-09T12:10:40.206877+00:00",
+  "run_id": "20261209T121040_206877Z",
+  "observations": {
+    "confirm_text": "Do you confirm action?",
+    "action": "dismissed",
+    "page_result": "You selected Cancel"
+  },
+  "screenshot": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/task_02_20261209T121040_206877Z.png",
+  "finished_at_utc": "2026-12-09T12:10:40.593996+00:00"
+}

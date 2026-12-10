@@ -1,0 +1,2 @@
+Alert text: You clicked a button
+Alert accepted.

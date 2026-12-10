@@ -1,0 +1,7 @@
+Lab-04 / Exercises / Exercise-03
+Script: exercise_03_prompt_dialog.py
+Mode: Actual Selenium execution on local demonstration targets
+Exit code: 0
+
+Prompt message: Please enter your name
+Prompt response: You entered Hassan Raza

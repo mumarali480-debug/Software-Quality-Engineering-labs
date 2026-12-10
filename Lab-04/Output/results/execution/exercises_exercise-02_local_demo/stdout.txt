@@ -1,0 +1,2 @@
+Confirm text: Do you confirm action?
+Page result: You selected Cancel

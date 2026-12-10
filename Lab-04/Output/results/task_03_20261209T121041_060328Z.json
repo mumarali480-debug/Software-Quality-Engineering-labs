@@ -1,0 +1,15 @@
+{
+  "lab": "Lab-04",
+  "task": "task_03",
+  "status": "PASSED",
+  "url": "https://demoqa.com/alerts",
+  "started_at_utc": "2026-12-09T12:10:41.060328+00:00",
+  "run_id": "20261209T121041_060328Z",
+  "observations": {
+    "prompt_text": "Please enter your name",
+    "entered_name": "Student Name",
+    "page_result": "You entered Student Name"
+  },
+  "screenshot": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/task_03_20261209T121041_060328Z.png",
+  "finished_at_utc": "2026-12-09T12:10:41.435924+00:00"
+}
