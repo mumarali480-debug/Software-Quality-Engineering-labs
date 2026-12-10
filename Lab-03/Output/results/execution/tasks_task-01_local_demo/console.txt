@@ -1,0 +1,6 @@
+Lab-03 / Tasks / Task-01
+Script: task_01_text_input_clear_submit.py
+Mode: Actual Selenium execution on local demonstration targets
+Exit code: 0
+
+Results page title: Software Quality Engineering - Local Search Demo

@@ -1,0 +1,27 @@
+{
+  "lab": "Lab-03",
+  "task": "task_04",
+  "status": "PASSED",
+  "url": "https://demoqa.com/automation-practice-form",
+  "started_at_utc": "2026-12-09T12:10:36.298655+00:00",
+  "run_id": "20261209T121036_298655Z",
+  "observations": {
+    "checkbox_id": "hobbies-checkbox-1",
+    "states": [
+      {
+        "step": "initial",
+        "selected": false
+      },
+      {
+        "step": "first click",
+        "selected": true
+      },
+      {
+        "step": "second click",
+        "selected": false
+      }
+    ]
+  },
+  "screenshot": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/task_04_20261209T121036_298655Z.png",
+  "finished_at_utc": "2026-12-09T12:10:36.699611+00:00"
+}

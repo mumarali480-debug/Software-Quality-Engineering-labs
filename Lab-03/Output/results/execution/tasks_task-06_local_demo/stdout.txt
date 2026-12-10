@@ -1,0 +1,99 @@
+Selected by visible text: Blue (value=1, index=1)
+Selected by index: Green (value=2, index=2)
+Selected by value: Red (value=red, index=0)
+{
+  "lab": "Lab-03",
+  "task": "task_06",
+  "status": "PASSED",
+  "url": "https://demoqa.com/select-menu",
+  "started_at_utc": "2026-12-09T12:10:38.031448+00:00",
+  "run_id": "20261209T121038_031448Z",
+  "observations": {
+    "available_options": [
+      {
+        "index": 0,
+        "text": "Red",
+        "value": "red"
+      },
+      {
+        "index": 1,
+        "text": "Blue",
+        "value": "1"
+      },
+      {
+        "index": 2,
+        "text": "Green",
+        "value": "2"
+      },
+      {
+        "index": 3,
+        "text": "Yellow",
+        "value": "3"
+      },
+      {
+        "index": 4,
+        "text": "Purple",
+        "value": "4"
+      },
+      {
+        "index": 5,
+        "text": "Black",
+        "value": "5"
+      },
+      {
+        "index": 6,
+        "text": "White",
+        "value": "6"
+      },
+      {
+        "index": 7,
+        "text": "Voilet",
+        "value": "7"
+      },
+      {
+        "index": 8,
+        "text": "Indigo",
+        "value": "8"
+      },
+      {
+        "index": 9,
+        "text": "Magenta",
+        "value": "9"
+      },
+      {
+        "index": 10,
+        "text": "Aqua",
+        "value": "10"
+      }
+    ],
+    "selections": [
+      {
+        "method": "visible text",
+        "selected": {
+          "index": 1,
+          "text": "Blue",
+          "value": "1"
+        }
+      },
+      {
+        "method": "index",
+        "selected": {
+          "index": 2,
+          "text": "Green",
+          "value": "2"
+        }
+      },
+      {
+        "method": "value",
+        "selected": {
+          "index": 0,
+          "text": "Red",
+          "value": "red"
+        }
+      }
+    ]
+  },
+  "screenshot": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/task_06_20261209T121038_031448Z.png",
+  "finished_at_utc": "2026-12-09T12:10:38.624734+00:00"
+}
+Result file: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/task_06_20261209T121038_031448Z.json

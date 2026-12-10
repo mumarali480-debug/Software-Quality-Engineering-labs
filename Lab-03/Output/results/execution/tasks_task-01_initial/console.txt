@@ -1,0 +1,46 @@
+Lab-03 / Tasks / Task-01
+Script: task_01_text_input_clear_submit.py
+Mode: Actual Selenium execution
+Exit code: 1
+
+
+STDERR
+Traceback (most recent call last):
+  File "/workspace/scratch/4771a21be2b9/tmp/lab_execution/run_one.py", line 110, in main
+    runpy.run_path(str(script), run_name='__main__')
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Tasks/Task-01/task_01_text_input_clear_submit.py", line 18, in <module>
+    search = driver.find_element(By.NAME, "q")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4771a21be2b9/tmp/lab_runtime/python/selenium/webdriver/remote/webdriver.py", line 1011, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4771a21be2b9/tmp/lab_runtime/python/selenium/webdriver/remote/webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+  File "/workspace/scratch/4771a21be2b9/tmp/lab_runtime/python/selenium/webdriver/remote/errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"css selector","selector":"[name="q"]"}
+  (Session info: chrome-headless-shell=159.0.8154.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+#0 0x5569576caeca <unknown>
+#1 0x556956ed0275 <unknown>
+#2 0x556956f12891 <unknown>
+#3 0x556956f12a91 <unknown>
+#4 0x556956f4fbc4 <unknown>
+#5 0x556956f4e233 <unknown>
+#6 0x556956f4da49 <unknown>
+#7 0x556956f09617 <unknown>
+#8 0x556956f0892f <unknown>
+#9 0x556956f09401 <unknown>
+#10 0x55695768528c <unknown>
+#11 0x55695768d40b <unknown>
+#12 0x5569576765e5 <unknown>
+#13 0x55695768e03e <unknown>
+#14 0x55695765e389 <unknown>
+#15 0x5569576b55a8 <unknown>
+#16 0x5569576b5749 <unknown>
+#17 0x5569576c9562 <unknown>
+#18 0x7ff2627388bb <unknown>
+

@@ -1,0 +1,38 @@
+{
+  "lab": "Lab-03",
+  "task": "Task-02",
+  "category": "Tasks",
+  "title": "task 02 checkboxes radio buttons",
+  "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Tasks/Task-02/task_02_checkboxes_radio_buttons.py",
+  "started_at_utc": "2026-12-09T12:10:34.541392+00:00",
+  "execution_mode": "Actual Selenium execution on local demonstration targets",
+  "headless": true,
+  "platform": "Linux",
+  "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-02_local_demo/stdout.txt",
+  "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-02_local_demo/stderr.txt",
+  "screenshots": [
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/task_02_20261209T121034_615055Z.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/execution/tasks_task-02_local_demo/browser_01_final.png"
+  ],
+  "browser_sessions": [
+    {
+      "number": 1,
+      "browser_version": "159.0.8154.59",
+      "final_url": "http://127.0.0.1:38403/automation-practice-form",
+      "final_title": "demosite"
+    }
+  ],
+  "notes": [
+    "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results."
+  ],
+  "navigation": [
+    {
+      "requested_url": "https://demoqa.com/automation-practice-form",
+      "executed_url": "http://127.0.0.1:38403/automation-practice-form"
+    }
+  ],
+  "exit_code": 0,
+  "status": "Completed",
+  "duration_seconds": 0.696,
+  "finished_at_utc": "2026-12-09T12:10:35.309093+00:00"
+}

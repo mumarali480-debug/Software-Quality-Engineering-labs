@@ -1,0 +1,55 @@
+Lab-03 / Tasks / Task-02
+Script: task_02_checkboxes_radio_buttons.py
+Mode: Actual Selenium execution
+Exit code: 1
+
+{
+  "lab": "Lab-03",
+  "task": "task_02",
+  "status": "FAILED",
+  "url": "https://demoqa.com/automation-practice-form",
+  "started_at_utc": "2026-12-09T12:04:59.228386+00:00",
+  "run_id": "20261209T120459_228386Z",
+  "observations": {},
+  "error": "TimeoutException: Message: \nStacktrace:\n#0 0x55e9160a7eca <unknown>\n#1 0x55e9158ad275 <unknown>\n#2 0x55e9158ef891 <unknown>\n#3 0x55e9158efa91 <unknown>\n#4 0x55e91592cbc4 <unknown>\n#5 0x55e91592b233 <unknown>\n#6 0x55e91592aa49 <unknown>\n#7 0x55e9158e6617 <unknown>\n#8 0x55e9158e592f <unknown>\n#9 0x55e9158e6401 <unknown>\n#10 0x55e91606228c <unknown>\n#11 0x55e91606a40b <unknown>\n#12 0x55e9160535e5 <unknown>\n#13 0x55e91606b03e <unknown>\n#14 0x55e91603b389 <unknown>\n#15 0x55e9160925a8 <unknown>\n#16 0x55e916092749 <unknown>\n#17 0x55e9160a6562 <unknown>\n#18 0x7f4629dba8bb <unknown>\n",
+  "screenshot": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/task_02_20261209T120459_228386Z.png",
+  "finished_at_utc": "2026-12-09T12:05:19.611845+00:00"
+}
+Result file: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/task_02_20261209T120459_228386Z.json
+
+STDERR
+Traceback (most recent call last):
+  File "/workspace/scratch/4771a21be2b9/tmp/lab_execution/run_one.py", line 110, in main
+    runpy.run_path(str(script), run_name='__main__')
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Tasks/Task-02/task_02_checkboxes_radio_buttons.py", line 122, in <module>
+    main()
+  File "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Tasks/Task-02/task_02_checkboxes_radio_buttons.py", line 78, in main
+    checkbox = wait.until(EC.presence_of_element_located((By.ID, checkbox_id)))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4771a21be2b9/tmp/lab_runtime/python/selenium/webdriver/support/wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+#0 0x55e9160a7eca <unknown>
+#1 0x55e9158ad275 <unknown>
+#2 0x55e9158ef891 <unknown>
+#3 0x55e9158efa91 <unknown>
+#4 0x55e91592cbc4 <unknown>
+#5 0x55e91592b233 <unknown>
+#6 0x55e91592aa49 <unknown>
+#7 0x55e9158e6617 <unknown>
+#8 0x55e9158e592f <unknown>
+#9 0x55e9158e6401 <unknown>
+#10 0x55e91606228c <unknown>
+#11 0x55e91606a40b <unknown>
+#12 0x55e9160535e5 <unknown>
+#13 0x55e91606b03e <unknown>
+#14 0x55e91603b389 <unknown>
+#15 0x55e9160925a8 <unknown>
+#16 0x55e916092749 <unknown>
+#17 0x55e9160a6562 <unknown>
+#18 0x7f4629dba8bb <unknown>
+

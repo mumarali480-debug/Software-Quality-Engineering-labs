@@ -1,0 +1,38 @@
+{
+  "lab": "Lab-03",
+  "task": "Task-03",
+  "category": "Tasks",
+  "title": "task 03 registration form basics",
+  "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Tasks/Task-03/task_03_registration_form_basics.py",
+  "started_at_utc": "2026-12-09T12:10:35.404074+00:00",
+  "execution_mode": "Actual Selenium execution on local demonstration targets",
+  "headless": true,
+  "platform": "Linux",
+  "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-03_local_demo/stdout.txt",
+  "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-03_local_demo/stderr.txt",
+  "screenshots": [
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/task_03_20261209T121035_471685Z.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/execution/tasks_task-03_local_demo/browser_01_final.png"
+  ],
+  "browser_sessions": [
+    {
+      "number": 1,
+      "browser_version": "159.0.8154.59",
+      "final_url": "http://127.0.0.1:38533/automation-practice-form",
+      "final_title": "demosite"
+    }
+  ],
+  "notes": [
+    "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results."
+  ],
+  "navigation": [
+    {
+      "requested_url": "https://demoqa.com/automation-practice-form",
+      "executed_url": "http://127.0.0.1:38533/automation-practice-form"
+    }
+  ],
+  "exit_code": 0,
+  "status": "Completed",
+  "duration_seconds": 0.683,
+  "finished_at_utc": "2026-12-09T12:10:36.153369+00:00"
+}

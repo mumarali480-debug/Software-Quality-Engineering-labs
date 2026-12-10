@@ -1,0 +1,35 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/4771a21be2b9/tmp/lab_execution/run_one.py", line 110, in main
+    runpy.run_path(str(script), run_name='__main__')
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Tasks/Task-02/task_02_checkboxes_radio_buttons.py", line 122, in <module>
+    main()
+  File "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Tasks/Task-02/task_02_checkboxes_radio_buttons.py", line 78, in main
+    checkbox = wait.until(EC.presence_of_element_located((By.ID, checkbox_id)))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/4771a21be2b9/tmp/lab_runtime/python/selenium/webdriver/support/wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+#0 0x55e9160a7eca <unknown>
+#1 0x55e9158ad275 <unknown>
+#2 0x55e9158ef891 <unknown>
+#3 0x55e9158efa91 <unknown>
+#4 0x55e91592cbc4 <unknown>
+#5 0x55e91592b233 <unknown>
+#6 0x55e91592aa49 <unknown>
+#7 0x55e9158e6617 <unknown>
+#8 0x55e9158e592f <unknown>
+#9 0x55e9158e6401 <unknown>
+#10 0x55e91606228c <unknown>
+#11 0x55e91606a40b <unknown>
+#12 0x55e9160535e5 <unknown>
+#13 0x55e91606b03e <unknown>
+#14 0x55e91603b389 <unknown>
+#15 0x55e9160925a8 <unknown>
+#16 0x55e916092749 <unknown>
+#17 0x55e9160a6562 <unknown>
+#18 0x7f4629dba8bb <unknown>
+
