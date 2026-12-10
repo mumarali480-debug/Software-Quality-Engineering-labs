@@ -1,0 +1,8 @@
+{
+  "scope": "Output-generation support script only; original lab program and downloaded frontend unchanged.",
+  "initial_run": "executionsupport_exercise-02_local_demo",
+  "initial_source_archive": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/executionsupport_exercise-02_local_demo/executed_support_initial.py",
+  "reason": "Actual Selenium error showed the decorative open-menu image was covered by button#react-burger-menu-btn.",
+  "correction": "Click the observed real menu button and wait for the sliding menu link to enter the viewport.",
+  "corrected_run_label": "corrected_local_demo"
+}

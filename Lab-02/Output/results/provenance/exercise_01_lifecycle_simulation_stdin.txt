@@ -1,0 +1,24 @@
+Open
+Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold.
+Open
+Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold.
+Open
+Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold.
+Duplicate
+Proposed duplicate: another sort direction fails in the same control and is grouped with BUG_003.
+BUG_003
+Duplicate
+Proposed duplicate: another sort direction fails in the same control and is grouped with BUG_003.
+BUG_003
+Open
+Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold.
+Open
+Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold.
+Open
+Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold.
+Open
+Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold.
+BUG_009
+SIMULATION ONLY: assume a developer corrects the Last Name field handler; no application code was changed.
+SIMULATION ONLY: assume a retest enters separate first and last names and continues successfully; no fixed build or actual retest was executed.
+Closed

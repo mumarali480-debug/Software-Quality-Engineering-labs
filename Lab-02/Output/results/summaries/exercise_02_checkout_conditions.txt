@@ -1,0 +1,22 @@
+Generated report contents (from actual CSV/JSON files)
+This summary is separate from the original program stdout.
+
+Mode: actual automated local-snapshot observations recorded by the original worksheet.
+6 conditions executed: 3 Pass, 3 Needs specification.
+No confirmed or hypothetical challenge defects were invented.
+
+CHK_01 | Pass
+With all required fields blank, Continue displayed 'Error: First Name is required' and remained on the information page.
+CHK_02 | Needs specification
+Non-empty unusual/long inputs were accepted and checkout reached Overview. Retained field lengths before Continue: {'first-name': 130, 'last-name': 10, 'postal-code': 139}. Exact length/character restrictions were not supplied, so this is not labelled a defect.
+CHK_03 | Needs specification
+Back returned to information and Forward returned to overview. Cart counts were 1 and 1. Information fields on Back were {'first-name': '', 'last-name': '', 'postal-code': ''}; whether those fields should persist requires a specification.
+CHK_04 | Needs specification
+Refresh retained the cart count (1 -> 1) but changed information fields from {'first-name': 'Sample', 'last-name': 'Student', 'postal-code': '12345'} to {'first-name': '', 'last-name': '', 'postal-code': ''}. Form persistence is unspecified.
+CHK_05 | Pass
+For 2 items priced ['29.99', '9.99'], sum=39.98, displayed subtotal=39.98, tax=3.20, total=43.18. Subtotal, 8% tax and grand-total comparisons all matched: True.
+CHK_06 | Pass
+Completed a two-item order (subtotal 39.98) and a one-item order (subtotal 29.99). Confirmation headers: 'Thank you for your order!', 'Thank you for your order!'; post-order cart counts: 0, 0.
+
+Follow-up: the manual asks for three challenge defect reports; this remains a student investigation item because these runs did not establish three defects.
+Initial support-run failure was a decorative-menu-image locator issue, not an application defect. It was corrected to the real button; both runs and the initial support source are retained.

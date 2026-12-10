@@ -1,0 +1,110 @@
+[
+  {
+    "requested_url": "https://www.saucedemo.com/assets/checkmark-VLWQafip.png",
+    "path": "assets/checkmark-VLWQafip.png",
+    "started_at_utc": "2026-12-09T12:14:01.239311+00:00",
+    "status": 200,
+    "final_url": "https://www.saucedemo.com/assets/checkmark-VLWQafip.png",
+    "content_type": "image/png",
+    "size_bytes": 5366,
+    "sha256": "214dc3a688360e3d98aad52e86db5447d9284f46712531fa580af5e18676be0c",
+    "image_verified": true,
+    "duration_seconds": 8.085
+  },
+  {
+    "requested_url": "https://www.saucedemo.com/assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+    "path": "assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+    "started_at_utc": "2026-12-09T12:14:01.247481+00:00",
+    "status": 200,
+    "final_url": "https://www.saucedemo.com/assets/red-tatt-1200x1500-E-qp6aYf.jpg",
+    "content_type": "image/jpeg",
+    "size_bytes": 30463,
+    "sha256": "c59c0e29b97b39ab838d4857ce8c25207d84fcd16fb537b9290e6bc699cae42a",
+    "image_verified": true,
+    "duration_seconds": 8.082
+  },
+  {
+    "requested_url": "https://www.saucedemo.com/assets/bike-light-1200x1500-DxcZRFOA.jpg",
+    "path": "assets/bike-light-1200x1500-DxcZRFOA.jpg",
+    "started_at_utc": "2026-12-09T12:14:01.238023+00:00",
+    "status": 200,
+    "final_url": "https://www.saucedemo.com/assets/bike-light-1200x1500-DxcZRFOA.jpg",
+    "content_type": "image/jpeg",
+    "size_bytes": 11975,
+    "sha256": "3501fbf253392f66ffafb41c2cc10186a5c4ff844eb4f3ac7873f4ee3ea4fba7",
+    "image_verified": true,
+    "duration_seconds": 8.092
+  },
+  {
+    "requested_url": "https://www.saucedemo.com/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+    "path": "assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+    "started_at_utc": "2026-12-09T12:14:01.238782+00:00",
+    "status": 200,
+    "final_url": "https://www.saucedemo.com/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg",
+    "content_type": "image/jpeg",
+    "size_bytes": 14983,
+    "sha256": "fc4ddd06519afdb286e1642ba071da3495841c75908e78230084d442df8adbeb",
+    "image_verified": true,
+    "duration_seconds": 8.091
+  },
+  {
+    "requested_url": "https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg",
+    "path": "assets/sl-404-Cq1a9k9X.jpg",
+    "started_at_utc": "2026-12-09T12:14:01.253420+00:00",
+    "status": 200,
+    "final_url": "https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg",
+    "content_type": "image/jpeg",
+    "size_bytes": 65641,
+    "sha256": "9889d597b9118b474cf97fb71a2ea0bbeb12abf29a18a216550506e934c6d0d9",
+    "image_verified": true,
+    "duration_seconds": 8.106
+  },
+  {
+    "requested_url": "https://www.saucedemo.com/assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+    "path": "assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+    "started_at_utc": "2026-12-09T12:14:01.246751+00:00",
+    "status": 200,
+    "final_url": "https://www.saucedemo.com/assets/red-onesie-1200x1500-BrSuq0ic.jpg",
+    "content_type": "image/jpeg",
+    "size_bytes": 18574,
+    "sha256": "1ce6da9368f6fb809a3e1488df6a6e3c290a3e8710ec6e0dc651bbe4de9279ba",
+    "image_verified": true,
+    "duration_seconds": 8.119
+  },
+  {
+    "requested_url": "https://www.saucedemo.com/assets/pony-express-BrqDAGzL.png",
+    "path": "assets/pony-express-BrqDAGzL.png",
+    "started_at_utc": "2026-12-09T12:14:01.245722+00:00",
+    "status": 200,
+    "final_url": "https://www.saucedemo.com/assets/pony-express-BrqDAGzL.png",
+    "content_type": "image/png",
+    "size_bytes": 48521,
+    "sha256": "844a2910656c18d0d83f3362f192745699045e07cf09d7ad45d53ecb698cdcc8",
+    "image_verified": true,
+    "duration_seconds": 8.129
+  },
+  {
+    "requested_url": "https://www.saucedemo.com/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+    "path": "assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+    "started_at_utc": "2026-12-09T12:14:01.252832+00:00",
+    "status": 200,
+    "final_url": "https://www.saucedemo.com/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg",
+    "content_type": "image/jpeg",
+    "size_bytes": 50028,
+    "sha256": "dd8951ec56bdb79d850941466bbf3d5804ba38426934592dfd4c77052ef1216d",
+    "image_verified": true,
+    "duration_seconds": 8.122
+  },
+  {
+    "requested_url": "https://www.saucedemo.com/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+    "path": "assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+    "started_at_utc": "2026-12-09T12:14:01.251832+00:00",
+    "status": 200,
+    "final_url": "https://www.saucedemo.com/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+    "content_type": "image/jpeg",
+    "size_bytes": 19681,
+    "sha256": "c69aa2c855808de7f7bed5932a703cd0a437b5665e351876e1bde05ffe6c67ab",
+    "image_verified": true,
+    "duration_seconds": 8.247
+  }
+]

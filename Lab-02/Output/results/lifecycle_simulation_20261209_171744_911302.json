@@ -1,0 +1,72 @@
+{
+  "source": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/defect_reports_20261209_171744_696199.csv",
+  "simulated_lifecycle": true,
+  "triage": [
+    {
+      "bug_id": "BUG_001",
+      "decision": "Open",
+      "reason": "Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold."
+    },
+    {
+      "bug_id": "BUG_002",
+      "decision": "Open",
+      "reason": "Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold."
+    },
+    {
+      "bug_id": "BUG_003",
+      "decision": "Open",
+      "reason": "Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold."
+    },
+    {
+      "bug_id": "BUG_004",
+      "decision": "Duplicate",
+      "reason": "Proposed duplicate: another sort direction fails in the same control and is grouped with BUG_003.",
+      "duplicate_of": "BUG_003"
+    },
+    {
+      "bug_id": "BUG_005",
+      "decision": "Duplicate",
+      "reason": "Proposed duplicate: another sort direction fails in the same control and is grouped with BUG_003.",
+      "duplicate_of": "BUG_003"
+    },
+    {
+      "bug_id": "BUG_006",
+      "decision": "Open",
+      "reason": "Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold."
+    },
+    {
+      "bug_id": "BUG_007",
+      "decision": "Open",
+      "reason": "Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold."
+    },
+    {
+      "bug_id": "BUG_008",
+      "decision": "Open",
+      "reason": "Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold."
+    },
+    {
+      "bug_id": "BUG_009",
+      "decision": "Open",
+      "reason": "Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold."
+    }
+  ],
+  "metrics": {
+    "total_defects": 9,
+    "major_or_critical": 5,
+    "major_or_critical_percent": 55.56
+  },
+  "simulation": {
+    "bug_id": "BUG_009",
+    "states": [
+      "New",
+      "Assigned",
+      "Open",
+      "Fixed",
+      "Retest",
+      "Closed"
+    ],
+    "simulated_developer_comment": "SIMULATION ONLY: assume a developer corrects the Last Name field handler; no application code was changed.",
+    "simulated_retest": "SIMULATION ONLY: assume a retest enters separate first and last names and continues successfully; no fixed build or actual retest was executed.",
+    "next_state_if_reopened": null
+  }
+}

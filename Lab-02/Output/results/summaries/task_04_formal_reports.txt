@@ -1,0 +1,27 @@
+Generated report contents (from actual CSV/JSON files)
+This summary is separate from the original program stdout.
+
+Mode: actual formal-report generation from recorded local-snapshot evidence.
+Severity and priority are assistant-proposed. Reports remain New.
+Report rows: 9
+
+BUG_001 | Repeated additional login delay for performance_glitch_user (proposed relative-performance defect)
+Severity: Minor; Priority: Medium; Status: New; Observation: OBS_02
+BUG_002 | All product images show the same unrelated picture for problem_user
+Severity: Major; Priority: Medium; Status: New; Observation: OBS_03
+BUG_003 | Reverse alphabetical sorting leaves the product list unchanged
+Severity: Minor; Priority: Medium; Status: New; Observation: OBS_04
+BUG_004 | Ascending price sorting leaves the product list unchanged
+Severity: Minor; Priority: Medium; Status: New; Observation: OBS_05
+BUG_005 | Descending price sorting leaves the product list unchanged
+Severity: Minor; Priority: Medium; Status: New; Observation: OBS_06
+BUG_006 | Bolt T-Shirt Add to cart does not add the item
+Severity: Major; Priority: High; Status: New; Observation: OBS_07
+BUG_007 | Backpack Remove on Products does not remove the item
+Severity: Major; Priority: High; Status: New; Observation: OBS_09
+BUG_008 | Backpack title opens Fleece Jacket details
+Severity: Major; Priority: High; Status: New; Observation: OBS_10
+BUG_009 | Last Name input overwrites First Name and blocks checkout
+Severity: Major; Priority: High; Status: New; Observation: OBS_12
+
+All actual results, reproduction steps and screenshot attachments are preserved in the CSV/JSON reports.

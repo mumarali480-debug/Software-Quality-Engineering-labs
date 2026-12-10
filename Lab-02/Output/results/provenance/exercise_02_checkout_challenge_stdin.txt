@@ -1,0 +1,19 @@
+With all required fields blank, Continue displayed 'Error: First Name is required' and remained on the information page.
+Pass
+Output/screenshots/checkout_CHK_01_20261209T121853_481497Z.png
+Non-empty unusual/long inputs were accepted and checkout reached Overview. Retained field lengths before Continue: {'first-name': 130, 'last-name': 10, 'postal-code': 139}. Exact length/character restrictions were not supplied, so this is not labelled a defect.
+Needs specification
+Output/screenshots/checkout_CHK_02_20261209T121853_481497Z.png
+Back returned to information and Forward returned to overview. Cart counts were 1 and 1. Information fields on Back were {'first-name': '', 'last-name': '', 'postal-code': ''}; whether those fields should persist requires a specification.
+Needs specification
+Output/screenshots/checkout_CHK_03_20261209T121853_481497Z.png
+Refresh retained the cart count (1 -> 1) but changed information fields from {'first-name': 'Sample', 'last-name': 'Student', 'postal-code': '12345'} to {'first-name': '', 'last-name': '', 'postal-code': ''}. Form persistence is unspecified.
+Needs specification
+Output/screenshots/checkout_CHK_04_20261209T121853_481497Z.png
+For 2 items priced ['29.99', '9.99'], sum=39.98, displayed subtotal=39.98, tax=3.20, total=43.18. Subtotal, 8% tax and grand-total comparisons all matched: True.
+Pass
+Output/screenshots/checkout_CHK_05_20261209T121853_481497Z.png
+Completed a two-item order (subtotal 39.98) and a one-item order (subtotal 29.99). Confirmation headers: 'Thank you for your order!', 'Thank you for your order!'; post-order cart counts: 0, 0.
+Pass
+Output/screenshots/checkout_CHK_06_20261209T121853_481497Z.png
+

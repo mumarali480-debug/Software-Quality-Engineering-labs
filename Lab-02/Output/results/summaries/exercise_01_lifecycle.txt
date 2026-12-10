@@ -1,0 +1,29 @@
+Generated report contents (from actual CSV/JSON files)
+This summary is separate from the original program stdout.
+
+Mode: actual worksheet execution with assistant-proposed triage.
+No partner exchanged reports. No developer actually fixed the application. No fixed-build retest was performed.
+Worksheet report-row metrics (include the two later duplicate rows):
+{
+  "total_defects": 9,
+  "major_or_critical": 5,
+  "major_or_critical_percent": 55.56
+}
+
+Proposed triage:
+BUG_001: Open
+BUG_002: Open
+BUG_003: Open
+BUG_004: Duplicate of BUG_003
+BUG_005: Duplicate of BUG_003
+BUG_006: Open
+BUG_007: Open
+BUG_008: Open
+BUG_009: Open
+
+Distinct proposed Open reports after deduplication: 7
+
+SIMULATED lifecycle:
+New -> Assigned -> Open -> Fixed -> Retest -> Closed
+SIMULATION ONLY: assume a developer corrects the Last Name field handler; no application code was changed.
+SIMULATION ONLY: assume a retest enters separate first and last names and continues successfully; no fixed build or actual retest was executed.

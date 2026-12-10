@@ -1,0 +1,30 @@
+Lab-02 / Exercises / Exercise-02
+Script: exercise_02_checkout_challenge.py
+Mode: Actual worksheet execution from six automated local-snapshot observations; no invented challenge defects
+Exit code: 0
+
+Log in as standard_user / secret_sauce and execute each condition manually.
+Confirm uncertain requirements before labeling behavior a defect.
+
+CHK_01: Leave all required checkout fields blank and select Continue.
+Check: Required information should be requested before proceeding.
+Your actual observation: Result (Pass/Fail/Blocked/Needs specification): Screenshot/log path, if captured: 
+CHK_02: Try unusual characters and very long text in name and postal-code fields.
+Check: Compare behavior with agreed input rules; the manual supplies no exact length/character limits.
+Your actual observation: Result (Pass/Fail/Blocked/Needs specification): Screenshot/log path, if captured: 
+CHK_03: Use the browser Back and Forward buttons between checkout steps.
+Check: Check navigation and whether order/cart state remains consistent.
+Your actual observation: Result (Pass/Fail/Blocked/Needs specification): Screenshot/log path, if captured: 
+CHK_04: Refresh the browser in the middle of checkout.
+Check: Observe cart/form state and compare it with the intended persistence behavior.
+Your actual observation: Result (Pass/Fail/Blocked/Needs specification): Screenshot/log path, if captured: 
+CHK_05: Compare the displayed item subtotal with the sum of individual item prices.
+Check: Item subtotal equals the sum of item prices; compare tax and final total separately.
+Your actual observation: Result (Pass/Fail/Blocked/Needs specification): Screenshot/log path, if captured: 
+CHK_06: Complete checkout once with one item and once with multiple items.
+Check: The confirmed order summary matches the cart in both cases.
+Your actual observation: Result (Pass/Fail/Blocked/Needs specification): Screenshot/log path, if captured: 
+The manual allows at least 3 real OR hypothetical challenge defect reports.
+Enter reports below; clearly choose Observed or Hypothetical. Leave title blank to finish.
+Defect title: Conditions: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/checkout_conditions_20261209_171929_412447.csv
+Fewer than 3 challenge defect reports were entered; that part remains to be completed.

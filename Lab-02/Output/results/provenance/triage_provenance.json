@@ -1,0 +1,54 @@
+{
+  "input_origin": "Assistant-proposed triage of local-snapshot reports; no partner exchanged reports and no actual developer fix or retest occurred.",
+  "triage": [
+    {
+      "bug_id": "BUG_001",
+      "proposed_decision": "Open",
+      "reason": "Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold."
+    },
+    {
+      "bug_id": "BUG_002",
+      "proposed_decision": "Open",
+      "reason": "Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold."
+    },
+    {
+      "bug_id": "BUG_003",
+      "proposed_decision": "Open",
+      "reason": "Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold."
+    },
+    {
+      "bug_id": "BUG_004",
+      "proposed_decision": "Duplicate",
+      "duplicate_of": "BUG_003",
+      "reason": "Proposed duplicate: another sort direction fails in the same control and is grouped with BUG_003."
+    },
+    {
+      "bug_id": "BUG_005",
+      "proposed_decision": "Duplicate",
+      "duplicate_of": "BUG_003",
+      "reason": "Proposed duplicate: another sort direction fails in the same control and is grouped with BUG_003."
+    },
+    {
+      "bug_id": "BUG_006",
+      "proposed_decision": "Open",
+      "reason": "Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold."
+    },
+    {
+      "bug_id": "BUG_007",
+      "proposed_decision": "Open",
+      "reason": "Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold."
+    },
+    {
+      "bug_id": "BUG_008",
+      "proposed_decision": "Open",
+      "reason": "Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold."
+    },
+    {
+      "bug_id": "BUG_009",
+      "proposed_decision": "Open",
+      "reason": "Proposed Open based on the captured local-snapshot evidence; product-owner review is still required for priority and any performance threshold."
+    }
+  ],
+  "simulation_only": true,
+  "distinct_open_reports_after_deduplication": 7
+}

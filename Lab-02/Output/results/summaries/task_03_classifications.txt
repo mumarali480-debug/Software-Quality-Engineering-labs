@@ -1,0 +1,22 @@
+Generated report contents (from actual CSV/JSON files)
+This summary is separate from the original program stdout.
+
+Mode: actual classification-script execution.
+Inputs: assistant-proposed judgments based on actual local-snapshot observations; not user-entered or peer-approved.
+12 observations classified; 9 marked as proposed defects; 3 successful/baseline observations retained as non-defects.
+
+OBS_01 | Defect=No | Severity=n/a | Priority=n/a
+OBS_02 | Defect=Yes | Severity=Minor | Priority=Medium
+OBS_03 | Defect=Yes | Severity=Major | Priority=Medium
+OBS_04 | Defect=Yes | Severity=Minor | Priority=Medium
+OBS_05 | Defect=Yes | Severity=Minor | Priority=Medium
+OBS_06 | Defect=Yes | Severity=Minor | Priority=Medium
+OBS_07 | Defect=Yes | Severity=Major | Priority=High
+OBS_08 | Defect=No | Severity=n/a | Priority=n/a
+OBS_09 | Defect=Yes | Severity=Major | Priority=High
+OBS_10 | Defect=Yes | Severity=Major | Priority=High
+OBS_11 | Defect=No | Severity=n/a | Priority=n/a
+OBS_12 | Defect=Yes | Severity=Major | Priority=High
+
+The three sorting observations are separate raw reproductions; two are later triaged as duplicates.
+The performance classification describes a reproduced relative slowdown; no numeric SLA compliance verdict is asserted.

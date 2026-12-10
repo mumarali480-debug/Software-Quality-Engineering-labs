@@ -1,0 +1,12 @@
+{
+  "account": "problem_user",
+  "roll_number": "DEMO",
+  "recorded_at": "2026-12-09T17:14:45.348178+05:00",
+  "status": "products_page_loaded",
+  "url": "http://127.0.0.1:40107/inventory.html",
+  "title": "Swag Labs",
+  "screenshot": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/task_01_products_20261209_171445_125047.png",
+  "operating_system": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "browser_version": "159.0.8154.59",
+  "image_issue": "Inspect the screenshot; no defect verdict was invented."
+}

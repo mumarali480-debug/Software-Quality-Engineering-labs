@@ -1,0 +1,46 @@
+Local SauceDemo client snapshot (Swag Store 3.0.0); Chrome Headless Shell 159.0.8154.59; Linux; not a live-site test
+Repeated additional login delay for performance_glitch_user (proposed relative-performance defect)
+
+Fresh browser session and local snapshot available; compare login measurements under the same conditions.
+
+
+All product images show the same unrelated picture for problem_user
+
+Logged in to the local snapshot as problem_user; follow the recorded starting cart state.
+
+
+Reverse alphabetical sorting leaves the product list unchanged
+
+Logged in to the local snapshot as problem_user; follow the recorded starting cart state.
+
+
+Ascending price sorting leaves the product list unchanged
+
+Logged in to the local snapshot as problem_user; follow the recorded starting cart state.
+
+
+Descending price sorting leaves the product list unchanged
+
+Logged in to the local snapshot as problem_user; follow the recorded starting cart state.
+
+
+Bolt T-Shirt Add to cart does not add the item
+
+Logged in to the local snapshot as problem_user; follow the recorded starting cart state.
+
+
+Backpack Remove on Products does not remove the item
+
+Logged in to the local snapshot as problem_user; follow the recorded starting cart state.
+
+
+Backpack title opens Fleece Jacket details
+
+Logged in to the local snapshot as problem_user; follow the recorded starting cart state.
+
+
+Last Name input overwrites First Name and blocks checkout
+
+Logged in to the local snapshot as problem_user; follow the recorded starting cart state.
+
+

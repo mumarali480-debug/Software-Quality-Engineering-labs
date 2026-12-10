@@ -1,0 +1,32 @@
+Lab-02 / Tasks / Task-03
+Script: task_03_classify_defects.py
+Mode: Actual reporting-script execution using recorded local-snapshot observations and assistant-proposed classifications
+Exit code: 0
+
+
+OBS_01: Login-to-Products times in three fresh sessions: [0.105, 0.08, 0.077] seconds; median 0.080 seconds.
+Is this a reproducible defect? (Yes/No): 
+OBS_02: Login-to-Products times in three fresh sessions: [5.098, 5.072, 5.1] seconds; median 5.098 seconds. Standard-user median was 0.080 seconds; median difference 5.017 seconds. No numeric SLA was supplied.
+Is this a reproducible defect? (Yes/No): Technical impact (Critical/Major/Minor/Trivial): Business urgency (High/Medium/Low): One sentence explaining technical impact: One sentence explaining business urgency: 
+OBS_03: 6 product images loaded successfully (naturalWidth > 0). Their distinct product labels all reference 1 image file(s): ['sl-404-Cq1a9k9X.jpg'].
+Is this a reproducible defect? (Yes/No): Technical impact (Critical/Major/Minor/Trivial): Business urgency (High/Medium/Low): One sentence explaining technical impact: One sentence explaining business urgency: 
+OBS_04: After choosing Name Z to A, observed order was ['Sauce Labs Backpack', 'Sauce Labs Bike Light', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Fleece Jacket', 'Sauce Labs Onesie', 'Test.allTheThings() T-Shirt (Red)']; expected sorted order ['Test.allTheThings() T-Shirt (Red)', 'Sauce Labs Onesie', 'Sauce Labs Fleece Jacket', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Bike Light', 'Sauce Labs Backpack']. Order matched expectation: False. Selected control value: az.
+Is this a reproducible defect? (Yes/No): Technical impact (Critical/Major/Minor/Trivial): Business urgency (High/Medium/Low): One sentence explaining technical impact: One sentence explaining business urgency: 
+OBS_05: After choosing Price low to high, observed order was [29.99, 9.99, 15.99, 49.99, 7.99, 15.99]; expected sorted order [7.99, 9.99, 15.99, 15.99, 29.99, 49.99]. Order matched expectation: False. Selected control value: az.
+Is this a reproducible defect? (Yes/No): Technical impact (Critical/Major/Minor/Trivial): Business urgency (High/Medium/Low): One sentence explaining technical impact: One sentence explaining business urgency: 
+OBS_06: After choosing Price high to low, observed order was [29.99, 9.99, 15.99, 49.99, 7.99, 15.99]; expected sorted order [49.99, 29.99, 15.99, 15.99, 9.99, 7.99]. Order matched expectation: False. Selected control value: az.
+Is this a reproducible defect? (Yes/No): Technical impact (Critical/Major/Minor/Trivial): Business urgency (High/Medium/Low): One sentence explaining technical impact: One sentence explaining business urgency: 
+OBS_07: Clicked Add to cart for Sauce Labs Bolt T-Shirt. Badge count before=0, after=0; button text after click='Add to cart'.
+Is this a reproducible defect? (Yes/No): Technical impact (Critical/Major/Minor/Trivial): Business urgency (High/Medium/Low): One sentence explaining technical impact: One sentence explaining business urgency: 
+OBS_08: Clicked Add to cart for Sauce Labs Backpack. Badge count before=0, after=1; expected 1.
+Is this a reproducible defect? (Yes/No): 
+OBS_09: Clicked Remove for Sauce Labs Backpack on the Products page. Badge count before=1, after=1; expected 0.
+Is this a reproducible defect? (Yes/No): Technical impact (Critical/Major/Minor/Trivial): Business urgency (High/Medium/Low): One sentence explaining technical impact: One sentence explaining business urgency: 
+OBS_10: Clicked Sauce Labs Backpack on the Products page; the details page displayed 'Sauce Labs Fleece Jacket', at path/query '?id=5'.
+Is this a reproducible defect? (Yes/No): Technical impact (Critical/Major/Minor/Trivial): Business urgency (High/Medium/Low): One sentence explaining technical impact: One sentence explaining business urgency: 
+OBS_11: Remove on the Cart screen changed badge count from 1 to 0; 0 cart rows remain.
+Is this a reproducible defect? (Yes/No): 
+OBS_12: After typing first name Sample and last name Student, actual field values were {'first-name': 't', 'last-name': '', 'postal-code': '12345'}. Clicking Continue displayed 'Error: Last Name is required'.
+Is this a reproducible defect? (Yes/No): Technical impact (Critical/Major/Minor/Trivial): Business urgency (High/Medium/Low): One sentence explaining technical impact: One sentence explaining business urgency: 
+Saved classifications: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/classified_defects_20261209_171744_521491.csv
+Defects classified: 9

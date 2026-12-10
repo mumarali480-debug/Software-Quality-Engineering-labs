@@ -1,0 +1,401 @@
+{
+  "execution_mode": "Automated equivalent of manual exploration on local SauceDemo snapshot",
+  "not_a_live_site_test": true,
+  "classification_status": "Raw observations only; severity and priority require proposed judgments.",
+  "observations": [
+    {
+      "id": "OBS_01",
+      "facts": {
+        "samples_seconds": [
+          0.10485409099965182,
+          0.08038794800040705,
+          0.07668297400005031
+        ],
+        "median_seconds": 0.08038794800040705,
+        "sample_count": 3
+      },
+      "actual_url": "http://127.0.0.1:35565/inventory.html",
+      "evidence": "Output/screenshots/exploration_OBS_01_20261209T121607_188938Z.png"
+    },
+    {
+      "id": "OBS_02",
+      "facts": {
+        "samples_seconds": [
+          5.097701502999826,
+          5.072241897000367,
+          5.100282861999858
+        ],
+        "median_seconds": 5.097701502999826,
+        "sample_count": 3
+      },
+      "actual_url": "http://127.0.0.1:35565/inventory.html",
+      "evidence": "Output/screenshots/exploration_OBS_02_20261209T121607_188938Z.png"
+    },
+    {
+      "id": "OBS_03",
+      "facts": {
+        "images": [
+          {
+            "alt": "Sauce Labs Backpack",
+            "complete": true,
+            "naturalHeight": 546,
+            "naturalWidth": 600,
+            "src": "http://127.0.0.1:35565/assets/sl-404-Cq1a9k9X.jpg"
+          },
+          {
+            "alt": "Sauce Labs Bike Light",
+            "complete": true,
+            "naturalHeight": 546,
+            "naturalWidth": 600,
+            "src": "http://127.0.0.1:35565/assets/sl-404-Cq1a9k9X.jpg"
+          },
+          {
+            "alt": "Sauce Labs Bolt T-Shirt",
+            "complete": true,
+            "naturalHeight": 546,
+            "naturalWidth": 600,
+            "src": "http://127.0.0.1:35565/assets/sl-404-Cq1a9k9X.jpg"
+          },
+          {
+            "alt": "Sauce Labs Fleece Jacket",
+            "complete": true,
+            "naturalHeight": 546,
+            "naturalWidth": 600,
+            "src": "http://127.0.0.1:35565/assets/sl-404-Cq1a9k9X.jpg"
+          },
+          {
+            "alt": "Sauce Labs Onesie",
+            "complete": true,
+            "naturalHeight": 546,
+            "naturalWidth": 600,
+            "src": "http://127.0.0.1:35565/assets/sl-404-Cq1a9k9X.jpg"
+          },
+          {
+            "alt": "Test.allTheThings() T-Shirt (Red)",
+            "complete": true,
+            "naturalHeight": 546,
+            "naturalWidth": 600,
+            "src": "http://127.0.0.1:35565/assets/sl-404-Cq1a9k9X.jpg"
+          }
+        ],
+        "distinct_image_files": [
+          "sl-404-Cq1a9k9X.jpg"
+        ]
+      },
+      "actual_url": "http://127.0.0.1:35565/inventory.html",
+      "evidence": "Output/screenshots/exploration_OBS_03_20261209T121607_188938Z.png"
+    },
+    {
+      "id": "OBS_04",
+      "facts": {
+        "before": [
+          {
+            "name": "Sauce Labs Backpack",
+            "price": 29.99
+          },
+          {
+            "name": "Sauce Labs Bike Light",
+            "price": 9.99
+          },
+          {
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": 15.99
+          },
+          {
+            "name": "Sauce Labs Fleece Jacket",
+            "price": 49.99
+          },
+          {
+            "name": "Sauce Labs Onesie",
+            "price": 7.99
+          },
+          {
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": 15.99
+          }
+        ],
+        "after": [
+          {
+            "name": "Sauce Labs Backpack",
+            "price": 29.99
+          },
+          {
+            "name": "Sauce Labs Bike Light",
+            "price": 9.99
+          },
+          {
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": 15.99
+          },
+          {
+            "name": "Sauce Labs Fleece Jacket",
+            "price": 49.99
+          },
+          {
+            "name": "Sauce Labs Onesie",
+            "price": 7.99
+          },
+          {
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": 15.99
+          }
+        ],
+        "expected_order": [
+          "Test.allTheThings() T-Shirt (Red)",
+          "Sauce Labs Onesie",
+          "Sauce Labs Fleece Jacket",
+          "Sauce Labs Bolt T-Shirt",
+          "Sauce Labs Bike Light",
+          "Sauce Labs Backpack"
+        ],
+        "actual_order": [
+          "Sauce Labs Backpack",
+          "Sauce Labs Bike Light",
+          "Sauce Labs Bolt T-Shirt",
+          "Sauce Labs Fleece Jacket",
+          "Sauce Labs Onesie",
+          "Test.allTheThings() T-Shirt (Red)"
+        ],
+        "matched": false,
+        "selected_value": "az"
+      },
+      "actual_url": "http://127.0.0.1:35565/inventory.html",
+      "evidence": "Output/screenshots/exploration_OBS_04_20261209T121607_188938Z.png"
+    },
+    {
+      "id": "OBS_05",
+      "facts": {
+        "before": [
+          {
+            "name": "Sauce Labs Backpack",
+            "price": 29.99
+          },
+          {
+            "name": "Sauce Labs Bike Light",
+            "price": 9.99
+          },
+          {
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": 15.99
+          },
+          {
+            "name": "Sauce Labs Fleece Jacket",
+            "price": 49.99
+          },
+          {
+            "name": "Sauce Labs Onesie",
+            "price": 7.99
+          },
+          {
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": 15.99
+          }
+        ],
+        "after": [
+          {
+            "name": "Sauce Labs Backpack",
+            "price": 29.99
+          },
+          {
+            "name": "Sauce Labs Bike Light",
+            "price": 9.99
+          },
+          {
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": 15.99
+          },
+          {
+            "name": "Sauce Labs Fleece Jacket",
+            "price": 49.99
+          },
+          {
+            "name": "Sauce Labs Onesie",
+            "price": 7.99
+          },
+          {
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": 15.99
+          }
+        ],
+        "expected_order": [
+          7.99,
+          9.99,
+          15.99,
+          15.99,
+          29.99,
+          49.99
+        ],
+        "actual_order": [
+          29.99,
+          9.99,
+          15.99,
+          49.99,
+          7.99,
+          15.99
+        ],
+        "matched": false,
+        "selected_value": "az"
+      },
+      "actual_url": "http://127.0.0.1:35565/inventory.html",
+      "evidence": "Output/screenshots/exploration_OBS_05_20261209T121607_188938Z.png"
+    },
+    {
+      "id": "OBS_06",
+      "facts": {
+        "before": [
+          {
+            "name": "Sauce Labs Backpack",
+            "price": 29.99
+          },
+          {
+            "name": "Sauce Labs Bike Light",
+            "price": 9.99
+          },
+          {
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": 15.99
+          },
+          {
+            "name": "Sauce Labs Fleece Jacket",
+            "price": 49.99
+          },
+          {
+            "name": "Sauce Labs Onesie",
+            "price": 7.99
+          },
+          {
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": 15.99
+          }
+        ],
+        "after": [
+          {
+            "name": "Sauce Labs Backpack",
+            "price": 29.99
+          },
+          {
+            "name": "Sauce Labs Bike Light",
+            "price": 9.99
+          },
+          {
+            "name": "Sauce Labs Bolt T-Shirt",
+            "price": 15.99
+          },
+          {
+            "name": "Sauce Labs Fleece Jacket",
+            "price": 49.99
+          },
+          {
+            "name": "Sauce Labs Onesie",
+            "price": 7.99
+          },
+          {
+            "name": "Test.allTheThings() T-Shirt (Red)",
+            "price": 15.99
+          }
+        ],
+        "expected_order": [
+          49.99,
+          29.99,
+          15.99,
+          15.99,
+          9.99,
+          7.99
+        ],
+        "actual_order": [
+          29.99,
+          9.99,
+          15.99,
+          49.99,
+          7.99,
+          15.99
+        ],
+        "matched": false,
+        "selected_value": "az"
+      },
+      "actual_url": "http://127.0.0.1:35565/inventory.html",
+      "evidence": "Output/screenshots/exploration_OBS_06_20261209T121607_188938Z.png"
+    },
+    {
+      "id": "OBS_07",
+      "facts": {
+        "before": 0,
+        "after": 0,
+        "button_text": "Add to cart",
+        "expected_after": 1
+      },
+      "actual_url": "http://127.0.0.1:35565/inventory.html",
+      "evidence": "Output/screenshots/exploration_OBS_07_20261209T121607_188938Z.png"
+    },
+    {
+      "id": "OBS_08",
+      "facts": {
+        "before": 0,
+        "after": 1,
+        "expected_after": 1
+      },
+      "actual_url": "http://127.0.0.1:35565/inventory.html",
+      "evidence": "Output/screenshots/exploration_OBS_08_20261209T121607_188938Z.png"
+    },
+    {
+      "id": "OBS_09",
+      "facts": {
+        "before": 1,
+        "after": 1,
+        "expected_after": 0
+      },
+      "actual_url": "http://127.0.0.1:35565/inventory.html",
+      "evidence": "Output/screenshots/exploration_OBS_09_20261209T121607_188938Z.png"
+    },
+    {
+      "id": "OBS_10",
+      "facts": {
+        "clicked_name": "Sauce Labs Backpack",
+        "displayed_name": "Sauce Labs Fleece Jacket",
+        "actual_url": "http://127.0.0.1:35565/inventory-item.html?id=5"
+      },
+      "actual_url": "http://127.0.0.1:35565/inventory-item.html?id=5",
+      "evidence": "Output/screenshots/exploration_OBS_10_20261209T121607_188938Z.png"
+    },
+    {
+      "id": "OBS_11",
+      "facts": {
+        "before": 1,
+        "after": 0,
+        "remaining_rows": 0
+      },
+      "actual_url": "http://127.0.0.1:35565/cart.html",
+      "evidence": "Output/screenshots/exploration_OBS_11_20261209T121607_188938Z.png"
+    },
+    {
+      "id": "OBS_12",
+      "facts": {
+        "typed": {
+          "first-name": "Sample",
+          "last-name": "Student",
+          "postal-code": "12345"
+        },
+        "actual_values": {
+          "first-name": "t",
+          "last-name": "",
+          "postal-code": "12345"
+        },
+        "validation_error": "Error: Last Name is required"
+      },
+      "actual_url": "http://127.0.0.1:35565/checkout-step-one.html",
+      "evidence": "Output/screenshots/exploration_OBS_12_20261209T121607_188938Z.png"
+    }
+  ],
+  "timings": {
+    "standard_user": [
+      0.10485409099965182,
+      0.08038794800040705,
+      0.07668297400005031
+    ],
+    "performance_glitch_user": [
+      5.097701502999826,
+      5.072241897000367,
+      5.100282861999858
+    ]
+  }
+}

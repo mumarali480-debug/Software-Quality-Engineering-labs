@@ -1,0 +1,115 @@
+{
+  "lab": "Lab-02",
+  "task": "Task-02",
+  "category": "ExecutionSupport",
+  "title": "automated exploration",
+  "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/ExecutionSupport/Task-02/automated_exploration.py",
+  "started_at_utc": "2026-12-09T12:16:07.080435+00:00",
+  "execution_mode": "Automated equivalent of manual exploration on local SauceDemo snapshot; original interactive Task 2 not executed",
+  "headless": true,
+  "platform": "Linux",
+  "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/executionsupport_task-02_local_demo/stdout.txt",
+  "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/executionsupport_task-02_local_demo/stderr.txt",
+  "screenshots": [
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/execution/executionsupport_task-02_local_demo/browser_01_final.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/execution/executionsupport_task-02_local_demo/browser_02_final.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_01_20261209T121607_188938Z.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/execution/executionsupport_task-02_local_demo/browser_03_final.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/execution/executionsupport_task-02_local_demo/browser_04_final.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/execution/executionsupport_task-02_local_demo/browser_05_final.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_02_20261209T121607_188938Z.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/execution/executionsupport_task-02_local_demo/browser_06_final.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_03_20261209T121607_188938Z.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_04_20261209T121607_188938Z.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_05_20261209T121607_188938Z.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_06_20261209T121607_188938Z.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_07_20261209T121607_188938Z.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_08_20261209T121607_188938Z.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_09_20261209T121607_188938Z.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_10_20261209T121607_188938Z.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_11_20261209T121607_188938Z.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_12_20261209T121607_188938Z.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/execution/executionsupport_task-02_local_demo/browser_07_final.png"
+  ],
+  "browser_sessions": [
+    {
+      "number": 1,
+      "browser_version": "159.0.8154.59",
+      "final_url": "http://127.0.0.1:35565/inventory.html",
+      "final_title": "Swag Labs"
+    },
+    {
+      "number": 2,
+      "browser_version": "159.0.8154.59",
+      "final_url": "http://127.0.0.1:35565/inventory.html",
+      "final_title": "Swag Labs"
+    },
+    {
+      "number": 3,
+      "browser_version": "159.0.8154.59",
+      "final_url": "http://127.0.0.1:35565/inventory.html",
+      "final_title": "Swag Labs"
+    },
+    {
+      "number": 4,
+      "browser_version": "159.0.8154.59",
+      "final_url": "http://127.0.0.1:35565/inventory.html",
+      "final_title": "Swag Labs"
+    },
+    {
+      "number": 5,
+      "browser_version": "159.0.8154.59",
+      "final_url": "http://127.0.0.1:35565/inventory.html",
+      "final_title": "Swag Labs"
+    },
+    {
+      "number": 6,
+      "browser_version": "159.0.8154.59",
+      "final_url": "http://127.0.0.1:35565/inventory.html",
+      "final_title": "Swag Labs"
+    },
+    {
+      "number": 7,
+      "browser_version": "159.0.8154.59",
+      "final_url": "http://127.0.0.1:35565/checkout-step-one.html",
+      "final_title": "Swag Labs"
+    }
+  ],
+  "notes": [
+    "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results."
+  ],
+  "navigation": [
+    {
+      "requested_url": "https://www.saucedemo.com/",
+      "executed_url": "http://127.0.0.1:35565/"
+    },
+    {
+      "requested_url": "https://www.saucedemo.com/",
+      "executed_url": "http://127.0.0.1:35565/"
+    },
+    {
+      "requested_url": "https://www.saucedemo.com/",
+      "executed_url": "http://127.0.0.1:35565/"
+    },
+    {
+      "requested_url": "https://www.saucedemo.com/",
+      "executed_url": "http://127.0.0.1:35565/"
+    },
+    {
+      "requested_url": "https://www.saucedemo.com/",
+      "executed_url": "http://127.0.0.1:35565/"
+    },
+    {
+      "requested_url": "https://www.saucedemo.com/",
+      "executed_url": "http://127.0.0.1:35565/"
+    },
+    {
+      "requested_url": "https://www.saucedemo.com/",
+      "executed_url": "http://127.0.0.1:35565/"
+    }
+  ],
+  "exit_code": 0,
+  "status": "Completed",
+  "duration_seconds": 29.445,
+  "finished_at_utc": "2026-12-09T12:16:36.619652+00:00"
+}

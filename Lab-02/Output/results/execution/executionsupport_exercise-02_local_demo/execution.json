@@ -1,0 +1,41 @@
+{
+  "lab": "Lab-02",
+  "task": "Exercise-02",
+  "category": "ExecutionSupport",
+  "title": "checkout probe",
+  "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/ExecutionSupport/Exercise-02/checkout_probe.py",
+  "started_at_utc": "2026-12-09T12:18:21.373962+00:00",
+  "execution_mode": "Actual automated checkout-condition observations on local SauceDemo snapshot; evidence for the manual worksheet",
+  "headless": true,
+  "platform": "Linux",
+  "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/executionsupport_exercise-02_local_demo/stdout.txt",
+  "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/executionsupport_exercise-02_local_demo/stderr.txt",
+  "screenshots": [
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/checkout_CHK_01_20261209T121821_477690Z.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/checkout_CHK_02_20261209T121821_477690Z.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/checkout_CHK_03_20261209T121821_477690Z.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/checkout_CHK_04_20261209T121821_477690Z.png",
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/execution/executionsupport_exercise-02_local_demo/browser_01_final.png"
+  ],
+  "browser_sessions": [
+    {
+      "number": 1,
+      "browser_version": "159.0.8154.59",
+      "final_url": "http://127.0.0.1:36237/checkout-step-one.html",
+      "final_title": "Swag Labs"
+    }
+  ],
+  "notes": [
+    "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results."
+  ],
+  "navigation": [
+    {
+      "requested_url": "https://www.saucedemo.com/",
+      "executed_url": "http://127.0.0.1:36237/"
+    }
+  ],
+  "exit_code": 1,
+  "status": "Failed",
+  "duration_seconds": 3.504,
+  "finished_at_utc": "2026-12-09T12:18:24.975898+00:00"
+}

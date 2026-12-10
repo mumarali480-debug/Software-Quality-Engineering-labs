@@ -1,0 +1,9 @@
+{
+  "raw_observations": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/raw_observations_local_demo_20261209T121607_188938Z.csv",
+  "classified": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/classified_defects_20261209_171744_521491.csv",
+  "formal_reports": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/defect_reports_20261209_171744_696199.csv",
+  "raw_count": 12,
+  "formal_report_count": 9,
+  "distinct_open_reports": 7,
+  "all_judgments_proposed": true
+}

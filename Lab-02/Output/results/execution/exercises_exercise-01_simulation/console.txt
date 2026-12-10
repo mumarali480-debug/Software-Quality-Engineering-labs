@@ -1,0 +1,33 @@
+Lab-02 / Exercises / Exercise-01
+Script: exercise_01_lifecycle_simulation.py
+Mode: Actual worksheet execution; assistant-proposed triage and explicitly simulated developer fix/retest; no peer review performed
+Exit code: 0
+
+Record peer triage; exchange the reports with your partner separately.
+
+BUG_001: Repeated additional login delay for performance_glitch_user (proposed relative-performance defect)
+Triage decision (Open/Rejected/Duplicate): One-sentence justification: 
+BUG_002: All product images show the same unrelated picture for problem_user
+Triage decision (Open/Rejected/Duplicate): One-sentence justification: 
+BUG_003: Reverse alphabetical sorting leaves the product list unchanged
+Triage decision (Open/Rejected/Duplicate): One-sentence justification: 
+BUG_004: Ascending price sorting leaves the product list unchanged
+Triage decision (Open/Rejected/Duplicate): One-sentence justification: Existing bug ID that describes the same defect: 
+BUG_005: Descending price sorting leaves the product list unchanged
+Triage decision (Open/Rejected/Duplicate): One-sentence justification: Existing bug ID that describes the same defect: 
+BUG_006: Bolt T-Shirt Add to cart does not add the item
+Triage decision (Open/Rejected/Duplicate): One-sentence justification: 
+BUG_007: Backpack Remove on Products does not remove the item
+Triage decision (Open/Rejected/Duplicate): One-sentence justification: 
+BUG_008: Backpack title opens Fleece Jacket details
+Triage decision (Open/Rejected/Duplicate): One-sentence justification: 
+BUG_009: Last Name input overwrites First Name and blocks checkout
+Triage decision (Open/Rejected/Duplicate): One-sentence justification: 
+Simulate a full cycle for one accepted defect.
+Bug ID (BUG_001/BUG_002/BUG_003/BUG_006/BUG_007/BUG_008/BUG_009): Simulated developer Fixed comment: Simulated retest steps and result: Retest outcome (Closed/Reopened): 
+Metrics: {
+  "total_defects": 9,
+  "major_or_critical": 5,
+  "major_or_critical_percent": 55.56
+}
+Saved: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/lifecycle_simulation_20261209_171744_911302.json

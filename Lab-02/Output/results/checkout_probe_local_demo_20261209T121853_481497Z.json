@@ -1,0 +1,125 @@
+{
+  "execution_mode": "Actual automated observations on local SauceDemo snapshot; not a live-site run",
+  "conditions": [
+    {
+      "ID": "CHK_01",
+      "Actual Result": "With all required fields blank, Continue displayed 'Error: First Name is required' and remained on the information page.",
+      "Status": "Pass",
+      "Evidence": "Output/screenshots/checkout_CHK_01_20261209T121853_481497Z.png",
+      "facts": {
+        "error": "Error: First Name is required",
+        "url": "http://127.0.0.1:37515/checkout-step-one.html"
+      }
+    },
+    {
+      "ID": "CHK_02",
+      "Actual Result": "Non-empty unusual/long inputs were accepted and checkout reached Overview. Retained field lengths before Continue: {'first-name': 130, 'last-name': 10, 'postal-code': 139}. Exact length/character restrictions were not supplied, so this is not labelled a defect.",
+      "Status": "Needs specification",
+      "Evidence": "Output/screenshots/checkout_CHK_02_20261209T121853_481497Z.png",
+      "facts": {
+        "submitted_fields": {
+          "first-name": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA-\u03a9",
+          "last-name": "Student!@#",
+          "postal-code": "!@#$%^&*()-99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999"
+        },
+        "accepted_to_overview": true
+      }
+    },
+    {
+      "ID": "CHK_03",
+      "Actual Result": "Back returned to information and Forward returned to overview. Cart counts were 1 and 1. Information fields on Back were {'first-name': '', 'last-name': '', 'postal-code': ''}; whether those fields should persist requires a specification.",
+      "Status": "Needs specification",
+      "Evidence": "Output/screenshots/checkout_CHK_03_20261209T121853_481497Z.png",
+      "facts": {
+        "back_fields": {
+          "first-name": "",
+          "last-name": "",
+          "postal-code": ""
+        },
+        "back_cart_count": 1,
+        "forward_cart_count": 1
+      }
+    },
+    {
+      "ID": "CHK_04",
+      "Actual Result": "Refresh retained the cart count (1 -> 1) but changed information fields from {'first-name': 'Sample', 'last-name': 'Student', 'postal-code': '12345'} to {'first-name': '', 'last-name': '', 'postal-code': ''}. Form persistence is unspecified.",
+      "Status": "Needs specification",
+      "Evidence": "Output/screenshots/checkout_CHK_04_20261209T121853_481497Z.png",
+      "facts": {
+        "before_fields": {
+          "first-name": "Sample",
+          "last-name": "Student",
+          "postal-code": "12345"
+        },
+        "after_fields": {
+          "first-name": "",
+          "last-name": "",
+          "postal-code": ""
+        },
+        "before_cart_count": 1,
+        "after_cart_count": 1
+      }
+    },
+    {
+      "ID": "CHK_05",
+      "Actual Result": "For 2 items priced ['29.99', '9.99'], sum=39.98, displayed subtotal=39.98, tax=3.20, total=43.18. Subtotal, 8% tax and grand-total comparisons all matched: True.",
+      "Status": "Pass",
+      "Evidence": "Output/screenshots/checkout_CHK_05_20261209T121853_481497Z.png",
+      "facts": {
+        "item_count": 2,
+        "item_prices": [
+          "29.99",
+          "9.99"
+        ],
+        "sum_of_prices": "39.98",
+        "displayed_subtotal": "39.98",
+        "displayed_tax": "3.20",
+        "displayed_total": "43.18",
+        "subtotal_matches": true,
+        "tax_matches_8_percent": true,
+        "grand_total_matches": true
+      }
+    },
+    {
+      "ID": "CHK_06",
+      "Actual Result": "Completed a two-item order (subtotal 39.98) and a one-item order (subtotal 29.99). Confirmation headers: 'Thank you for your order!', 'Thank you for your order!'; post-order cart counts: 0, 0.",
+      "Status": "Pass",
+      "Evidence": "Output/screenshots/checkout_CHK_06_20261209T121853_481497Z.png",
+      "facts": {
+        "multiple_item_order": {
+          "item_count": 2,
+          "item_prices": [
+            "29.99",
+            "9.99"
+          ],
+          "sum_of_prices": "39.98",
+          "displayed_subtotal": "39.98",
+          "displayed_tax": "3.20",
+          "displayed_total": "43.18",
+          "subtotal_matches": true,
+          "tax_matches_8_percent": true,
+          "grand_total_matches": true
+        },
+        "single_item_order": {
+          "item_count": 1,
+          "item_prices": [
+            "29.99"
+          ],
+          "sum_of_prices": "29.99",
+          "displayed_subtotal": "29.99",
+          "displayed_tax": "2.40",
+          "displayed_total": "32.39",
+          "subtotal_matches": true,
+          "tax_matches_8_percent": true,
+          "grand_total_matches": true
+        },
+        "multiple_confirmation": "Thank you for your order!",
+        "single_confirmation": "Thank you for your order!",
+        "multiple_post_order_cart_count": 0,
+        "single_post_order_cart_count": 0,
+        "multiple_order_evidence": "Output/screenshots/checkout_CHK_06_multiple_20261209T121853_481497Z.png"
+      }
+    }
+  ],
+  "confirmed_challenge_defects": []
+}

@@ -1,0 +1,8 @@
+Generated report contents (from actual CSV/JSON files)
+This summary is separate from the original program stdout.
+
+Mode: actual Selenium execution on local SauceDemo snapshot.
+Account: problem_user. Demonstration roll number: DEMO.
+Products heading loaded and browser screenshot was captured.
+All nine referenced image assets were downloaded and verified; Task 2 additionally checked all six product images complete and naturalWidth > 0.
+This is not a live-site result.

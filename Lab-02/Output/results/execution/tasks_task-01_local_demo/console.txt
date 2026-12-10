@@ -1,0 +1,8 @@
+Lab-02 / Tasks / Task-01
+Script: task_01_environment_setup.py
+Mode: Actual Selenium execution on local SauceDemo snapshot; demonstration roll number DEMO
+Exit code: 0
+
+Products page loaded. Screenshot: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/task_01_products_20261209_171445_125047.png
+Work folder: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/LAB02_DEMO
+Compare each product name with its displayed image.

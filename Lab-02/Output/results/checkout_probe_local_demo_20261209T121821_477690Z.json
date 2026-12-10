@@ -1,0 +1,65 @@
+{
+  "execution_mode": "Actual automated observations on local SauceDemo snapshot; not a live-site run",
+  "conditions": [
+    {
+      "ID": "CHK_01",
+      "Actual Result": "With all required fields blank, Continue displayed 'Error: First Name is required' and remained on the information page.",
+      "Status": "Pass",
+      "Evidence": "Output/screenshots/checkout_CHK_01_20261209T121821_477690Z.png",
+      "facts": {
+        "error": "Error: First Name is required",
+        "url": "http://127.0.0.1:36237/checkout-step-one.html"
+      }
+    },
+    {
+      "ID": "CHK_02",
+      "Actual Result": "Non-empty unusual/long inputs were accepted and checkout reached Overview. Retained field lengths before Continue: {'first-name': 130, 'last-name': 10, 'postal-code': 139}. Exact length/character restrictions were not supplied, so this is not labelled a defect.",
+      "Status": "Needs specification",
+      "Evidence": "Output/screenshots/checkout_CHK_02_20261209T121821_477690Z.png",
+      "facts": {
+        "submitted_fields": {
+          "first-name": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA-\u03a9",
+          "last-name": "Student!@#",
+          "postal-code": "!@#$%^&*()-99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999"
+        },
+        "accepted_to_overview": true
+      }
+    },
+    {
+      "ID": "CHK_03",
+      "Actual Result": "Back returned to information and Forward returned to overview. Cart counts were 1 and 1. Information fields on Back were {'first-name': '', 'last-name': '', 'postal-code': ''}; whether those fields should persist requires a specification.",
+      "Status": "Needs specification",
+      "Evidence": "Output/screenshots/checkout_CHK_03_20261209T121821_477690Z.png",
+      "facts": {
+        "back_fields": {
+          "first-name": "",
+          "last-name": "",
+          "postal-code": ""
+        },
+        "back_cart_count": 1,
+        "forward_cart_count": 1
+      }
+    },
+    {
+      "ID": "CHK_04",
+      "Actual Result": "Refresh retained the cart count (1 -> 1) but changed information fields from {'first-name': 'Sample', 'last-name': 'Student', 'postal-code': '12345'} to {'first-name': '', 'last-name': '', 'postal-code': ''}. Form persistence is unspecified.",
+      "Status": "Needs specification",
+      "Evidence": "Output/screenshots/checkout_CHK_04_20261209T121821_477690Z.png",
+      "facts": {
+        "before_fields": {
+          "first-name": "Sample",
+          "last-name": "Student",
+          "postal-code": "12345"
+        },
+        "after_fields": {
+          "first-name": "",
+          "last-name": "",
+          "postal-code": ""
+        },
+        "before_cart_count": 1,
+        "after_cart_count": 1
+      }
+    }
+  ],
+  "confirmed_challenge_defects": []
+}
