@@ -1,0 +1,241 @@
+{
+  "lab": 7,
+  "task": 1,
+  "source_task": 19,
+  "target": "https://demoqa.com/automation-practice-form",
+  "status": "PASS",
+  "started_utc": "2026-12-09T12:10:49.614008+00:00",
+  "required_before_submit": [
+    {
+      "border_color": "rgb(222, 226, 230)",
+      "checked": false,
+      "class_name": " mr-sm-2 form-control",
+      "css_invalid": true,
+      "id": "firstName",
+      "labels": [],
+      "name": "",
+      "required": true,
+      "type": "text",
+      "valid": false,
+      "validation_message": "Please fill out this field.",
+      "value": "",
+      "value_missing": true
+    },
+    {
+      "border_color": "rgb(222, 226, 230)",
+      "checked": false,
+      "class_name": " mr-sm-2 form-control",
+      "css_invalid": true,
+      "id": "lastName",
+      "labels": [],
+      "name": "",
+      "required": true,
+      "type": "text",
+      "valid": false,
+      "validation_message": "Please fill out this field.",
+      "value": "",
+      "value_missing": true
+    },
+    {
+      "border_color": "rgb(222, 226, 230)",
+      "checked": false,
+      "class_name": "form-check-input",
+      "css_invalid": true,
+      "id": "gender-radio-1",
+      "labels": [
+        {
+          "color": "rgb(33, 37, 41)",
+          "text": "Male"
+        }
+      ],
+      "name": "gender",
+      "required": true,
+      "type": "radio",
+      "valid": false,
+      "validation_message": "Please select one of these options.",
+      "value": "Male",
+      "value_missing": true
+    },
+    {
+      "border_color": "rgb(222, 226, 230)",
+      "checked": false,
+      "class_name": "form-check-input",
+      "css_invalid": true,
+      "id": "gender-radio-2",
+      "labels": [
+        {
+          "color": "rgb(33, 37, 41)",
+          "text": "Female"
+        }
+      ],
+      "name": "gender",
+      "required": true,
+      "type": "radio",
+      "valid": false,
+      "validation_message": "Please select one of these options.",
+      "value": "Female",
+      "value_missing": true
+    },
+    {
+      "border_color": "rgb(222, 226, 230)",
+      "checked": false,
+      "class_name": "form-check-input",
+      "css_invalid": true,
+      "id": "gender-radio-3",
+      "labels": [
+        {
+          "color": "rgb(33, 37, 41)",
+          "text": "Other"
+        }
+      ],
+      "name": "gender",
+      "required": true,
+      "type": "radio",
+      "valid": false,
+      "validation_message": "Please select one of these options.",
+      "value": "Other",
+      "value_missing": true
+    },
+    {
+      "border_color": "rgb(222, 226, 230)",
+      "checked": false,
+      "class_name": " mr-sm-2 form-control",
+      "css_invalid": true,
+      "id": "userNumber",
+      "labels": [],
+      "name": "",
+      "required": true,
+      "type": "text",
+      "valid": false,
+      "validation_message": "Please fill out this field.",
+      "value": "",
+      "value_missing": true
+    }
+  ],
+  "submit_method": "WebDriver click",
+  "required_after_submit": [
+    {
+      "border_color": "rgb(222, 226, 230)",
+      "checked": false,
+      "class_name": " mr-sm-2 form-control",
+      "css_invalid": true,
+      "id": "firstName",
+      "labels": [],
+      "name": "",
+      "required": true,
+      "type": "text",
+      "valid": false,
+      "validation_message": "Please fill out this field.",
+      "value": "",
+      "value_missing": true
+    },
+    {
+      "border_color": "rgb(222, 226, 230)",
+      "checked": false,
+      "class_name": " mr-sm-2 form-control",
+      "css_invalid": true,
+      "id": "lastName",
+      "labels": [],
+      "name": "",
+      "required": true,
+      "type": "text",
+      "valid": false,
+      "validation_message": "Please fill out this field.",
+      "value": "",
+      "value_missing": true
+    },
+    {
+      "border_color": "rgb(220, 53, 69)",
+      "checked": false,
+      "class_name": "form-check-input",
+      "css_invalid": true,
+      "id": "gender-radio-1",
+      "labels": [
+        {
+          "color": "rgb(220, 53, 69)",
+          "text": "Male"
+        }
+      ],
+      "name": "gender",
+      "required": true,
+      "type": "radio",
+      "valid": false,
+      "validation_message": "Please select one of these options.",
+      "value": "Male",
+      "value_missing": true
+    },
+    {
+      "border_color": "rgb(220, 53, 69)",
+      "checked": false,
+      "class_name": "form-check-input",
+      "css_invalid": true,
+      "id": "gender-radio-2",
+      "labels": [
+        {
+          "color": "rgb(220, 53, 69)",
+          "text": "Female"
+        }
+      ],
+      "name": "gender",
+      "required": true,
+      "type": "radio",
+      "valid": false,
+      "validation_message": "Please select one of these options.",
+      "value": "Female",
+      "value_missing": true
+    },
+    {
+      "border_color": "rgb(220, 53, 69)",
+      "checked": false,
+      "class_name": "form-check-input",
+      "css_invalid": true,
+      "id": "gender-radio-3",
+      "labels": [
+        {
+          "color": "rgb(220, 53, 69)",
+          "text": "Other"
+        }
+      ],
+      "name": "gender",
+      "required": true,
+      "type": "radio",
+      "valid": false,
+      "validation_message": "Please select one of these options.",
+      "value": "Other",
+      "value_missing": true
+    },
+    {
+      "border_color": "rgb(222, 226, 230)",
+      "checked": false,
+      "class_name": " mr-sm-2 form-control",
+      "css_invalid": true,
+      "id": "userNumber",
+      "labels": [],
+      "name": "",
+      "required": true,
+      "type": "text",
+      "valid": false,
+      "validation_message": "Please fill out this field.",
+      "value": "",
+      "value_missing": true
+    }
+  ],
+  "form_class_after_submit": "was-validated",
+  "native_popup_disabled_by_form": true,
+  "visible_inline_errors": [],
+  "success_modal_visible": false,
+  "screenshot": "Output/screenshots/task_01_empty_required_20261209T121049_613981Z.png",
+  "finished_utc": "2026-12-09T12:10:50.122689+00:00",
+  "execution_context": {
+    "added_by": "Output preparation harness (provenance annotation only; test observations unchanged)",
+    "mode": "Actual Selenium execution on a local snapshot of downloaded DemoQA client-side assets; not a live-site test",
+    "navigation": [
+      {
+        "requested_url": "https://demoqa.com/automation-practice-form",
+        "executed_url": "http://127.0.0.1:34475/automation-practice-form"
+      }
+    ],
+    "snapshot_source": "https://demoqa.com/automation-practice-form",
+    "snapshot_downloaded_utc": "2026-12-09T12:08:29.116897+00:00"
+  }
+}

@@ -1,0 +1,2 @@
+PASS: the local form rejected mismatched passwords and accepted matching values.
+Result report: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/task_03_password_confirmation_20261209T120610_198779Z.json

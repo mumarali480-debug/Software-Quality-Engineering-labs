@@ -1,0 +1,1 @@
+Border color (should be red): rgb(220, 53, 69)

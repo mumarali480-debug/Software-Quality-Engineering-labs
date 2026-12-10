@@ -1,0 +1,5 @@
+Email: notanemail -> Validation: Please match the requested format.
+Email: missing@ -> Validation: Please match the requested format.
+Email: @nodomain.com -> Validation: Please match the requested format.
+Email: user@.com -> Validation: Please match the requested format.
+Valid-format email entered: test@example.com

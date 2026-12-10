@@ -1,0 +1,69 @@
+{
+  "lab": 7,
+  "task": 2,
+  "source_task": 20,
+  "target": "https://demoqa.com/automation-practice-form",
+  "status": "FAIL",
+  "screenshots": [
+    "Output/screenshots/task_02_alphabetical_input_20261209T121050_428994Z.png",
+    "Output/screenshots/task_02_numeric_control_20261209T121050_428994Z.png"
+  ],
+  "strict_requirement": "The phone input retains no alphabetical characters",
+  "started_utc": "2026-12-09T12:10:50.429020+00:00",
+  "typed_letters": "abcdefghij",
+  "state_before_submit": {
+    "border_color": "rgb(222, 226, 230)",
+    "maxlength": 10,
+    "minlength": 10,
+    "pattern": "\\d*",
+    "pattern_mismatch": true,
+    "type": "text",
+    "valid": false,
+    "validation_message": "Please match the requested format.",
+    "value": "abcdefghij",
+    "value_missing": false
+  },
+  "input_filtering_passed": false,
+  "submit_method": "WebDriver click",
+  "state_after_submit": {
+    "border_color": "rgb(213, 217, 228)",
+    "maxlength": 10,
+    "minlength": 10,
+    "pattern": "\\d*",
+    "pattern_mismatch": true,
+    "type": "text",
+    "valid": false,
+    "validation_message": "Please match the requested format.",
+    "value": "abcdefghij",
+    "value_missing": false
+  },
+  "other_invalid_required_fields": [],
+  "success_modal_visible": false,
+  "submission_rejection_passed": true,
+  "numeric_positive_control": {
+    "border_color": "rgb(220, 53, 69)",
+    "maxlength": 10,
+    "minlength": 10,
+    "pattern": "\\d*",
+    "pattern_mismatch": false,
+    "type": "text",
+    "valid": true,
+    "validation_message": "",
+    "value": "0300123456",
+    "value_missing": false
+  },
+  "error": "The input retained alphabetical characters. Submission validation rejected them, but the task's strict requirement to prevent letter entry failed. See both observations in the report.",
+  "finished_utc": "2026-12-09T12:10:51.269193+00:00",
+  "execution_context": {
+    "added_by": "Output preparation harness (provenance annotation only; test observations unchanged)",
+    "mode": "Actual Selenium execution on a local snapshot of downloaded DemoQA client-side assets; not a live-site test",
+    "navigation": [
+      {
+        "requested_url": "https://demoqa.com/automation-practice-form",
+        "executed_url": "http://127.0.0.1:35885/automation-practice-form"
+      }
+    ],
+    "snapshot_source": "https://demoqa.com/automation-practice-form",
+    "snapshot_downloaded_utc": "2026-12-09T12:08:29.116897+00:00"
+  }
+}

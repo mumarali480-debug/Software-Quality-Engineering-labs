@@ -1,0 +1,37 @@
+{
+  "lab": "Lab-07",
+  "task": "Exercise-02",
+  "category": "Exercises",
+  "title": "exercise 02 email format validation",
+  "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Exercises/Exercise-02/exercise_02_email_format_validation.py",
+  "started_at_utc": "2026-12-09T12:10:53.470363+00:00",
+  "execution_mode": "Actual Selenium execution on local DemoQA snapshot",
+  "headless": true,
+  "platform": "Linux",
+  "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/execution/exercises_exercise-02_local_demo/stdout.txt",
+  "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/execution/exercises_exercise-02_local_demo/stderr.txt",
+  "screenshots": [
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/execution/exercises_exercise-02_local_demo/browser_01_final.png"
+  ],
+  "browser_sessions": [
+    {
+      "number": 1,
+      "browser_version": "159.0.8154.59",
+      "final_url": "http://127.0.0.1:38951/automation-practice-form",
+      "final_title": "demosite"
+    }
+  ],
+  "notes": [
+    "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results."
+  ],
+  "navigation": [
+    {
+      "requested_url": "https://demoqa.com/automation-practice-form",
+      "executed_url": "http://127.0.0.1:38951/automation-practice-form"
+    }
+  ],
+  "exit_code": 0,
+  "status": "Completed",
+  "duration_seconds": 1.19,
+  "finished_at_utc": "2026-12-09T12:10:54.741668+00:00"
+}

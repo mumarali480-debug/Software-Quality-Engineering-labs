@@ -1,0 +1,6 @@
+Lab-07 / Exercises / Exercise-01
+Script: exercise_01_required_field_validation.py
+Mode: Actual Selenium execution on local DemoQA snapshot
+Exit code: 0
+
+Border color (should be red): rgb(220, 53, 69)

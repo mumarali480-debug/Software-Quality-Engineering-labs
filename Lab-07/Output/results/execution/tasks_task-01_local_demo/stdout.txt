@@ -1,0 +1,9 @@
+firstName: Please fill out this field. | border=rgb(222, 226, 230)
+lastName: Please fill out this field. | border=rgb(222, 226, 230)
+gender-radio-1: Please select one of these options. | border=rgb(220, 53, 69)
+gender-radio-2: Please select one of these options. | border=rgb(220, 53, 69)
+gender-radio-3: Please select one of these options. | border=rgb(220, 53, 69)
+userNumber: Please fill out this field. | border=rgb(222, 226, 230)
+PASS: empty required values are invalid and the success modal did not appear.
+The report distinguishes native validation properties from visible inline text.
+Result report: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/task_01_empty_required_20261209T121049_613981Z.json

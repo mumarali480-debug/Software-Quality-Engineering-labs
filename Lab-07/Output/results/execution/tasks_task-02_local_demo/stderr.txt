@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/4771a21be2b9/tmp/lab_execution/run_one.py", line 155, in main
+    runpy.run_path(str(script), run_name='__main__')
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Tasks/Task-02/task_02_phone_alphabetical_characters.py", line 174, in <module>
+    main()
+  File "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Tasks/Task-02/task_02_phone_alphabetical_characters.py", line 145, in main
+    assert report["input_filtering_passed"], (
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: The input retained alphabetical characters. Submission validation rejected them, but the task's strict requirement to prevent letter entry failed. See both observations in the report.

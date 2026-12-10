@@ -1,0 +1,10 @@
+Lab-07 / Exercises / Exercise-02
+Script: exercise_02_email_format_validation.py
+Mode: Actual Selenium execution on local DemoQA snapshot
+Exit code: 0
+
+Email: notanemail -> Validation: Please match the requested format.
+Email: missing@ -> Validation: Please match the requested format.
+Email: @nodomain.com -> Validation: Please match the requested format.
+Email: user@.com -> Validation: Please match the requested format.
+Valid-format email entered: test@example.com
