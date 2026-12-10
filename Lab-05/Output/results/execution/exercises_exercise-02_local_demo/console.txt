@@ -1,0 +1,7 @@
+Lab-05 / Exercises / Exercise-02
+Script: exercise_02_explicit_wait.py
+Mode: Actual Selenium execution on unchanged local DemoQA source snapshot
+Exit code: 0
+
+Button clicked after it became clickable.
+Color change element visible: Color Change

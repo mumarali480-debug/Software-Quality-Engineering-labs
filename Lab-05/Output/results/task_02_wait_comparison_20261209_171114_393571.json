@@ -1,0 +1,23 @@
+{
+  "url": "https://demoqa.com/dynamic-properties",
+  "condition": "DOM presence",
+  "element_id": "visibleAfter",
+  "timeout_seconds": 15,
+  "observations": [
+    {
+      "strategy": "implicit",
+      "status": "located",
+      "lookup_seconds": 5.038068,
+      "element_id": "visibleAfter",
+      "text": "Visible After 5 Seconds"
+    },
+    {
+      "strategy": "explicit",
+      "status": "located",
+      "lookup_seconds": 5.142935,
+      "element_id": "visibleAfter",
+      "text": "Visible After 5 Seconds"
+    }
+  ],
+  "interpretation": "Both trials wait for DOM presence of visibleAfter. An implicit wait applies to element searches globally; the explicit wait applies to this condition. Presence does not establish visibility or clickability. A short lookup can mean the element appeared before navigation returned. Page load timing, network variation, and polling affect the observations. Do not infer that one strategy is universally faster from these two readings."
+}

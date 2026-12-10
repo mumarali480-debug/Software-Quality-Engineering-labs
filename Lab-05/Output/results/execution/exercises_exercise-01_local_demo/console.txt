@@ -1,0 +1,6 @@
+Lab-05 / Exercises / Exercise-01
+Script: exercise_01_implicit_wait.py
+Mode: Actual Selenium execution on unchanged local DemoQA source snapshot
+Exit code: 0
+
+Button text: Will enable 5 seconds

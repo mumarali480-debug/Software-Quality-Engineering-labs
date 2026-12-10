@@ -1,0 +1,37 @@
+{
+  "lab": "Lab-05",
+  "task": "Task-01",
+  "category": "Tasks",
+  "title": "task 01",
+  "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Tasks/Task-01/task_01.py",
+  "started_at_utc": "2026-12-09T12:10:57.683850+00:00",
+  "execution_mode": "Actual Selenium execution on unchanged local DemoQA source snapshot",
+  "headless": true,
+  "platform": "Linux",
+  "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/results/execution/tasks_task-01_local_demo/stdout.txt",
+  "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/results/execution/tasks_task-01_local_demo/stderr.txt",
+  "screenshots": [
+    "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/screenshots/execution/tasks_task-01_local_demo/browser_01_final.png"
+  ],
+  "browser_sessions": [
+    {
+      "number": 1,
+      "browser_version": "159.0.8154.59",
+      "final_url": "http://127.0.0.1:40699/dynamic-properties",
+      "final_title": "demosite"
+    }
+  ],
+  "notes": [
+    "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results."
+  ],
+  "navigation": [
+    {
+      "requested_url": "https://demoqa.com/dynamic-properties",
+      "executed_url": "http://127.0.0.1:40699/dynamic-properties"
+    }
+  ],
+  "exit_code": 0,
+  "status": "Completed",
+  "duration_seconds": 5.686,
+  "finished_at_utc": "2026-12-09T12:11:03.447480+00:00"
+}

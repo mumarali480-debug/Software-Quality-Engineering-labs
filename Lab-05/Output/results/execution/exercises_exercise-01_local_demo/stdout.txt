@@ -1,0 +1,1 @@
+Button text: Will enable 5 seconds

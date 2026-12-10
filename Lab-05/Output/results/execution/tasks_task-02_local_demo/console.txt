@@ -1,0 +1,9 @@
+Lab-05 / Tasks / Task-02
+Script: task_02.py
+Mode: Actual Selenium execution on unchanged local DemoQA source snapshot
+Exit code: 0
+
+implicit: located (5.038068 seconds)
+explicit: located (5.142935 seconds)
+Both trials wait for DOM presence of visibleAfter. An implicit wait applies to element searches globally; the explicit wait applies to this condition. Presence does not establish visibility or clickability. A short lookup can mean the element appeared before navigation returned. Page load timing, network variation, and polling affect the observations. Do not infer that one strategy is universally faster from these two readings.
+Results: /workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/results/task_02_wait_comparison_20261209_171114_393571.json
